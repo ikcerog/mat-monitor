@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-11-28T16:25:59.707635",
+    "generated_at": "2026-11-29T16:32:25.965337",
     "synthesis_period": "Recent period",
     "data_points": {
       "total_stories": 83,
@@ -11,36 +11,38 @@
   "narrative_threads": [
     {
       "thread_id": "thread_01",
-      "narrative": "Industry movement: ikea & huge - media",
-      "theme": "Industry Dynamics",
+      "narrative": "Technology adoption wave: ai & los - ai ai",
+      "theme": "Technology & Innovation",
       "supporting_signals": [
-        "signal_000",
-        "signal_005",
-        "signal_004"
+        "signal_002",
+        "signal_003"
       ],
-      "story_count": 38,
+      "story_count": 35,
       "momentum": "mixed",
       "key_players": {
         "brands": [
-          "IKEA"
+          "Experian"
         ],
         "technologies": [
+          "AI",
+          "LOS",
+          "personalization",
           "artificial intelligence"
         ],
         "themes": []
       },
-      "time_depth": "developing",
+      "time_depth": "sustained",
       "outlook": "evolving"
     },
     {
       "thread_id": "thread_02",
-      "narrative": "Cultural shift toward anomaly - brand",
+      "narrative": "Cultural shift toward ai & anomaly - new",
       "theme": "Workplace & Culture",
       "supporting_signals": [
-        "signal_001",
-        "signal_002"
+        "signal_005",
+        "signal_000"
       ],
-      "story_count": 24,
+      "story_count": 29,
       "momentum": "mixed",
       "key_players": {
         "brands": [
@@ -67,8 +69,15 @@
     },
     "housing_market_dynamics": {
       "description": "Consumer housing market trends and shifts",
-      "signals": [],
-      "story_count": 0,
+      "signals": [
+        {
+          "id": "signal_001",
+          "name": "AI & IKEA - Marketing",
+          "story_count": 12,
+          "momentum": "stable"
+        }
+      ],
+      "story_count": 12,
       "key_themes": []
     },
     "customer_experience": {
@@ -81,19 +90,19 @@
       "description": "Enterprise culture and employee experience",
       "signals": [
         {
-          "id": "signal_001",
-          "name": "Anomaly - Brand",
-          "story_count": 14,
+          "id": "signal_005",
+          "name": "AI & Anomaly - New",
+          "story_count": 17,
           "momentum": "stable"
         },
         {
-          "id": "signal_002",
-          "name": "Experian & AI - Company",
-          "story_count": 10,
+          "id": "signal_000",
+          "name": "Years Company Time",
+          "story_count": 12,
           "momentum": "stable"
         }
       ],
-      "story_count": 24,
+      "story_count": 29,
       "key_themes": [
         "Equity",
         "mental health"
@@ -103,31 +112,25 @@
       "description": "Broader industry changes and disruption",
       "signals": [
         {
-          "id": "signal_003",
+          "id": "signal_002",
           "name": "AI & LOS - Ai Ai",
           "story_count": 21,
           "momentum": "stable"
         },
         {
-          "id": "signal_000",
-          "name": "IKEA & huge - Media",
-          "story_count": 21,
-          "momentum": "stable"
-        },
-        {
-          "id": "signal_005",
-          "name": "artificial intelligence - Real",
-          "story_count": 11,
+          "id": "signal_003",
+          "name": "AI & artificial intelligence - Bank",
+          "story_count": 14,
           "momentum": "stable"
         },
         {
           "id": "signal_004",
-          "name": "Bank Payments Charter",
-          "story_count": 6,
+          "name": "News Friday 90",
+          "story_count": 7,
           "momentum": "stable"
         }
       ],
-      "story_count": 59,
+      "story_count": 42,
       "key_themes": []
     }
   },
@@ -155,11 +158,11 @@
     "key_technologies": [
       {
         "name": "AI",
-        "mentions": 22
+        "mentions": 25
       },
       {
         "name": "artificial intelligence",
-        "mentions": 3
+        "mentions": 2
       },
       {
         "name": "LOS",
@@ -200,13 +203,13 @@
     },
     "enterprise_culture": {
       "signal_count": 2,
-      "story_count": 24,
+      "story_count": 29,
       "top_signals": [
-        "Anomaly - Brand",
-        "Experian & AI - Company"
+        "AI & Anomaly - New",
+        "Years Company Time"
       ],
       "momentum": "mixed",
-      "key_insight": "Cultural emphasis on anomaly - brand"
+      "key_insight": "Cultural emphasis on ai & anomaly - new"
     },
     "brand_storytelling": {
       "signal_count": 0,
@@ -227,8 +230,8 @@
     ],
     "attention_areas": [
       "AI & LOS - Ai Ai",
-      "IKEA & huge - Media",
-      "Anomaly - Brand"
+      "AI & Anomaly - New",
+      "AI & artificial intelligence - Bank"
     ],
     "strategic_questions": [
       "What's driving technology adoption patterns?",
