@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-03T09:28:26.990431",
+    "generated_at": "2026-12-04T16:27:49.232086",
     "synthesis_period": "Recent period",
     "data_points": {
       "total_stories": 93,
@@ -10,52 +10,55 @@
   },
   "narrative_threads": [
     {
+      "thread_id": "thread_01",
+      "narrative": "Technology adoption wave: ai & los - campaign",
+      "theme": "Technology & Innovation",
+      "supporting_signals": [
+        "signal_005",
+        "signal_003",
+        "signal_000",
+        "signal_006"
+      ],
+      "story_count": 52,
+      "momentum": "mixed",
+      "key_players": {
+        "brands": [
+          "Experian",
+          "IKEA"
+        ],
+        "technologies": [
+          "AI",
+          "Los",
+          "Salesforce",
+          "artificial intelligence",
+          "LOS"
+        ],
+        "themes": [
+          "mental health"
+        ]
+      },
+      "time_depth": "developing",
+      "outlook": "evolving"
+    },
+    {
       "thread_id": "thread_02",
-      "narrative": "Industry movement: ai - day",
+      "narrative": "Industry movement: ai - ai ai",
       "theme": "Industry Dynamics",
       "supporting_signals": [
-        "signal_006",
         "signal_004",
-        "signal_000",
-        "signal_001"
+        "signal_001",
+        "signal_002"
       ],
       "story_count": 41,
       "momentum": "mixed",
       "key_players": {
         "brands": [],
         "technologies": [
-          "AI",
-          "Accessibility"
+          "AI"
         ],
         "themes": []
       },
       "time_depth": "developing",
-      "outlook": "evolving"
-    },
-    {
-      "thread_id": "thread_01",
-      "narrative": "Cultural shift toward ikea - brand",
-      "theme": "Workplace & Culture",
-      "supporting_signals": [
-        "signal_002",
-        "signal_003"
-      ],
-      "story_count": 33,
-      "momentum": "mixed",
-      "key_players": {
-        "brands": [
-          "IKEA",
-          "Experian"
-        ],
-        "technologies": [
-          "artificial intelligence"
-        ],
-        "themes": [
-          "collaboration",
-          "mental health"
-        ]
-      },
-      "time_depth": "sustained",
       "outlook": "evolving"
     }
   ],
@@ -68,42 +71,37 @@
     },
     "housing_market_dynamics": {
       "description": "Consumer housing market trends and shifts",
-      "signals": [
-        {
-          "id": "signal_000",
-          "name": "Content Fast Inventory",
-          "story_count": 10,
-          "momentum": "stable"
-        }
-      ],
-      "story_count": 10,
+      "signals": [],
+      "story_count": 0,
       "key_themes": []
     },
     "customer_experience": {
       "description": "Consumer-facing improvements and storytelling",
-      "signals": [],
-      "story_count": 0,
-      "key_themes": []
+      "signals": [
+        {
+          "id": "signal_003",
+          "name": "AI & Salesforce - Tv",
+          "story_count": 13,
+          "momentum": "stable"
+        }
+      ],
+      "story_count": 13,
+      "key_themes": [
+        "messaging"
+      ]
     },
     "workplace_culture": {
       "description": "Enterprise culture and employee experience",
       "signals": [
         {
-          "id": "signal_002",
-          "name": "IKEA - Brand",
-          "story_count": 21,
-          "momentum": "stable"
-        },
-        {
-          "id": "signal_003",
-          "name": "artificial intelligence & Experian - Real",
-          "story_count": 12,
+          "id": "signal_005",
+          "name": "AI & Los - Campaign",
+          "story_count": 23,
           "momentum": "stable"
         }
       ],
-      "story_count": 33,
+      "story_count": 23,
       "key_themes": [
-        "collaboration",
         "mental health"
       ]
     },
@@ -112,31 +110,52 @@
       "signals": [
         {
           "id": "signal_005",
-          "name": "AI & artificial intelligence - Ai Ai",
-          "story_count": 19,
-          "momentum": "stable"
-        },
-        {
-          "id": "signal_006",
-          "name": "AI - Day",
-          "story_count": 14,
+          "name": "AI & Los - Campaign",
+          "story_count": 23,
           "momentum": "stable"
         },
         {
           "id": "signal_004",
-          "name": "Accessibility & Anomaly - Bank",
-          "story_count": 13,
+          "name": "AI - Ai Ai",
+          "story_count": 20,
           "momentum": "stable"
         },
         {
           "id": "signal_001",
+          "name": "AI - Ad",
+          "story_count": 16,
+          "momentum": "stable"
+        },
+        {
+          "id": "signal_003",
+          "name": "AI & Salesforce - Tv",
+          "story_count": 13,
+          "momentum": "stable"
+        },
+        {
+          "id": "signal_000",
+          "name": "artificial intelligence & IKEA - New",
+          "story_count": 11,
+          "momentum": "stable"
+        },
+        {
+          "id": "signal_002",
           "name": "Super Bowl Super Bowl",
-          "story_count": 4,
+          "story_count": 5,
+          "momentum": "stable"
+        },
+        {
+          "id": "signal_006",
+          "name": "AI & LOS - Apple",
+          "story_count": 5,
           "momentum": "stable"
         }
       ],
-      "story_count": 50,
-      "key_themes": []
+      "story_count": 93,
+      "key_themes": [
+        "mental health",
+        "messaging"
+      ]
     }
   },
   "momentum_analysis": {
@@ -163,33 +182,38 @@
     "key_technologies": [
       {
         "name": "AI",
-        "mentions": 19
+        "mentions": 29
       },
       {
         "name": "artificial intelligence",
-        "mentions": 3
+        "mentions": 2
       },
       {
-        "name": "Accessibility",
+        "name": "Los",
         "mentions": 1
       },
       {
         "name": "LOS",
+        "mentions": 1
+      },
+      {
+        "name": "Salesforce",
         "mentions": 1
       }
     ],
     "influential_voices": [],
     "cultural_movements": [
       {
-        "theme": "collaboration",
-        "frequency": 1
-      },
-      {
         "theme": "mental health",
         "frequency": 1
       }
     ],
-    "storytelling_approaches": []
+    "storytelling_approaches": [
+      {
+        "approach": "messaging",
+        "frequency": 1
+      }
+    ]
   },
   "focus_area_insights": {
     "mortgage_lending": {
@@ -200,45 +224,57 @@
       "key_insight": "Limited coverage in this period"
     },
     "housing_market": {
-      "signal_count": 1,
-      "story_count": 10,
-      "top_signals": [
-        "Content Fast Inventory"
-      ],
-      "momentum": "mixed",
-      "key_insight": "Market narrative centered on content fast inventory"
-    },
-    "enterprise_culture": {
-      "signal_count": 2,
-      "story_count": 33,
-      "top_signals": [
-        "IKEA - Brand",
-        "artificial intelligence & Experian - Real"
-      ],
-      "momentum": "mixed",
-      "key_insight": "Cultural emphasis on ikea - brand"
-    },
-    "brand_storytelling": {
       "signal_count": 0,
       "story_count": 0,
       "top_signals": [],
       "momentum": "stable",
       "key_insight": "Limited coverage in this period"
+    },
+    "enterprise_culture": {
+      "signal_count": 1,
+      "story_count": 23,
+      "top_signals": [
+        "AI & Los - Campaign"
+      ],
+      "momentum": "mixed",
+      "key_insight": "Cultural emphasis on ai & los - campaign"
+    },
+    "brand_storytelling": {
+      "signal_count": 1,
+      "story_count": 13,
+      "top_signals": [
+        "AI & Salesforce - Tv"
+      ],
+      "momentum": "mixed",
+      "key_insight": "Storytelling direction: ai & salesforce - tv"
     }
   },
-  "emerging_patterns": [],
+  "emerging_patterns": [
+    {
+      "pattern_type": "technology_wave",
+      "description": "Technology adoption theme across multiple signals",
+      "technologies": [
+        "AI",
+        "Los",
+        "Salesforce",
+        "artificial intelligence",
+        "LOS"
+      ],
+      "signal_count": 4,
+      "significance": "high"
+    }
+  ],
   "strategic_narrative": {
-    "headline": "Focus on IKEA - Brand",
-    "executive_summary": "Analysis of 93 stories across 7 thematic areas. mixed momentum across the landscape. Primary attention on ikea - brand.",
+    "headline": "Focus on AI & Los - Campaign",
+    "executive_summary": "Analysis of 93 stories across 7 thematic areas. mixed momentum across the landscape. Primary attention on ai & los - campaign.",
     "key_shifts": [],
     "dominant_themes": [
-      "collaboration",
       "mental health"
     ],
     "attention_areas": [
-      "IKEA - Brand",
-      "AI & artificial intelligence - Ai Ai",
-      "AI - Day"
+      "AI & Los - Campaign",
+      "AI - Ai Ai",
+      "AI - Ad"
     ],
     "strategic_questions": [
       "What's driving technology adoption patterns?",
