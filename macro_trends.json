@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-04T16:27:49.232086",
+    "generated_at": "2026-12-05T16:38:09.562270",
     "synthesis_period": "Recent period",
     "data_points": {
       "total_stories": 93,
@@ -11,52 +11,75 @@
   "narrative_threads": [
     {
       "thread_id": "thread_01",
-      "narrative": "Technology adoption wave: ai & los - campaign",
+      "narrative": "Technology adoption wave: ai & los - ai ai",
       "theme": "Technology & Innovation",
       "supporting_signals": [
-        "signal_005",
-        "signal_003",
-        "signal_000",
-        "signal_006"
+        "signal_004",
+        "signal_001"
       ],
-      "story_count": 52,
+      "story_count": 39,
+      "momentum": "mixed",
+      "key_players": {
+        "brands": [],
+        "technologies": [
+          "AI",
+          "LOS",
+          "Salesforce",
+          "artificial intelligence",
+          "Los"
+        ],
+        "themes": [
+          "equity"
+        ]
+      },
+      "time_depth": "sustained",
+      "outlook": "evolving"
+    },
+    {
+      "thread_id": "thread_02",
+      "narrative": "Industry movement: super bowl super bowl",
+      "theme": "Industry Dynamics",
+      "supporting_signals": [
+        "signal_002",
+        "signal_006",
+        "signal_005"
+      ],
+      "story_count": 31,
       "momentum": "mixed",
       "key_players": {
         "brands": [
-          "Experian",
-          "IKEA"
+          "U.S. Bank"
         ],
         "technologies": [
-          "AI",
-          "Los",
-          "Salesforce",
-          "artificial intelligence",
-          "LOS"
+          "AI"
         ],
-        "themes": [
-          "mental health"
-        ]
+        "themes": []
       },
       "time_depth": "developing",
       "outlook": "evolving"
     },
     {
-      "thread_id": "thread_02",
-      "narrative": "Industry movement: ai - ai ai",
-      "theme": "Industry Dynamics",
+      "thread_id": "thread_03",
+      "narrative": "Cultural shift toward ikea & experian - real",
+      "theme": "Workplace & Culture",
       "supporting_signals": [
-        "signal_004",
-        "signal_001",
-        "signal_002"
+        "signal_000",
+        "signal_003"
       ],
-      "story_count": 41,
+      "story_count": 23,
       "momentum": "mixed",
       "key_players": {
-        "brands": [],
-        "technologies": [
-          "AI"
+        "brands": [
+          "IKEA",
+          "Experian"
         ],
-        "themes": []
+        "technologies": [
+          "artificial intelligence"
+        ],
+        "themes": [
+          "mental health",
+          "DEI"
+        ]
       },
       "time_depth": "developing",
       "outlook": "evolving"
@@ -71,22 +94,32 @@
     },
     "housing_market_dynamics": {
       "description": "Consumer housing market trends and shifts",
-      "signals": [],
-      "story_count": 0,
-      "key_themes": []
+      "signals": [
+        {
+          "id": "signal_004",
+          "name": "AI & LOS - Ai Ai",
+          "story_count": 22,
+          "momentum": "stable"
+        }
+      ],
+      "story_count": 22,
+      "key_themes": [
+        "equity"
+      ]
     },
     "customer_experience": {
       "description": "Consumer-facing improvements and storytelling",
       "signals": [
         {
           "id": "signal_003",
-          "name": "AI & Salesforce - Tv",
-          "story_count": 13,
+          "name": "artificial intelligence - Attention",
+          "story_count": 11,
           "momentum": "stable"
         }
       ],
-      "story_count": 13,
+      "story_count": 11,
       "key_themes": [
+        "DEI",
         "messaging"
       ]
     },
@@ -94,67 +127,69 @@
       "description": "Enterprise culture and employee experience",
       "signals": [
         {
-          "id": "signal_005",
-          "name": "AI & Los - Campaign",
-          "story_count": 23,
+          "id": "signal_004",
+          "name": "AI & LOS - Ai Ai",
+          "story_count": 22,
+          "momentum": "stable"
+        },
+        {
+          "id": "signal_000",
+          "name": "IKEA & Experian - Real",
+          "story_count": 12,
+          "momentum": "stable"
+        },
+        {
+          "id": "signal_003",
+          "name": "artificial intelligence - Attention",
+          "story_count": 11,
           "momentum": "stable"
         }
       ],
-      "story_count": 23,
+      "story_count": 45,
       "key_themes": [
-        "mental health"
+        "DEI",
+        "equity",
+        "mental health",
+        "messaging"
       ]
     },
     "industry_transformation": {
       "description": "Broader industry changes and disruption",
       "signals": [
         {
-          "id": "signal_005",
-          "name": "AI & Los - Campaign",
-          "story_count": 23,
-          "momentum": "stable"
-        },
-        {
           "id": "signal_004",
-          "name": "AI - Ai Ai",
-          "story_count": 20,
-          "momentum": "stable"
-        },
-        {
-          "id": "signal_001",
-          "name": "AI - Ad",
-          "story_count": 16,
-          "momentum": "stable"
-        },
-        {
-          "id": "signal_003",
-          "name": "AI & Salesforce - Tv",
-          "story_count": 13,
-          "momentum": "stable"
-        },
-        {
-          "id": "signal_000",
-          "name": "artificial intelligence & IKEA - New",
-          "story_count": 11,
+          "name": "AI & LOS - Ai Ai",
+          "story_count": 22,
           "momentum": "stable"
         },
         {
           "id": "signal_002",
           "name": "Super Bowl Super Bowl",
-          "story_count": 5,
+          "story_count": 17,
+          "momentum": "stable"
+        },
+        {
+          "id": "signal_001",
+          "name": "AI & Los - Apple",
+          "story_count": 17,
           "momentum": "stable"
         },
         {
           "id": "signal_006",
-          "name": "AI & LOS - Apple",
+          "name": "AI & U.S. Bank - Bank",
+          "story_count": 9,
+          "momentum": "stable"
+        },
+        {
+          "id": "signal_005",
+          "name": "AI & Anomaly - Agency",
           "story_count": 5,
           "momentum": "stable"
         }
       ],
-      "story_count": 93,
+      "story_count": 70,
       "key_themes": [
-        "mental health",
-        "messaging"
+        "equity"
       ]
     }
   },
@@ -177,12 +212,16 @@
       {
         "name": "Experian",
         "mentions": 1
+      },
+      {
+        "name": "U.S. Bank",
+        "mentions": 1
       }
     ],
     "key_technologies": [
       {
         "name": "AI",
-        "mentions": 29
+        "mentions": 28
       },
       {
         "name": "artificial intelligence",
@@ -199,12 +238,24 @@
       {
         "name": "Salesforce",
         "mentions": 1
+      },
+      {
+        "name": "web app",
+        "mentions": 1
       }
     ],
     "influential_voices": [],
     "cultural_movements": [
       {
+        "theme": "DEI",
+        "frequency": 1
+      },
+      {
         "theme": "mental health",
+        "frequency": 1
+      },
+      {
+        "theme": "equity",
         "frequency": 1
       }
     ],
@@ -224,57 +275,48 @@
       "key_insight": "Limited coverage in this period"
     },
     "housing_market": {
-      "signal_count": 0,
-      "story_count": 0,
-      "top_signals": [],
-      "momentum": "stable",
-      "key_insight": "Limited coverage in this period"
-    },
-    "enterprise_culture": {
       "signal_count": 1,
-      "story_count": 23,
+      "story_count": 22,
       "top_signals": [
-        "AI & Los - Campaign"
+        "AI & LOS - Ai Ai"
       ],
       "momentum": "mixed",
-      "key_insight": "Cultural emphasis on ai & los - campaign"
+      "key_insight": "Market narrative centered on ai & los - ai ai"
+    },
+    "enterprise_culture": {
+      "signal_count": 3,
+      "story_count": 45,
+      "top_signals": [
+        "AI & LOS - Ai Ai",
+        "IKEA & Experian - Real",
+        "artificial intelligence - Attention"
+      ],
+      "momentum": "mixed",
+      "key_insight": "Cultural emphasis on ai & los - ai ai"
     },
     "brand_storytelling": {
       "signal_count": 1,
-      "story_count": 13,
+      "story_count": 11,
       "top_signals": [
-        "AI & Salesforce - Tv"
+        "artificial intelligence - Attention"
       ],
       "momentum": "mixed",
-      "key_insight": "Storytelling direction: ai & salesforce - tv"
+      "key_insight": "Storytelling direction: artificial intelligence - attention"
     }
   },
-  "emerging_patterns": [
-    {
-      "pattern_type": "technology_wave",
-      "description": "Technology adoption theme across multiple signals",
-      "technologies": [
-        "AI",
-        "Los",
-        "Salesforce",
-        "artificial intelligence",
-        "LOS"
-      ],
-      "signal_count": 4,
-      "significance": "high"
-    }
-  ],
+  "emerging_patterns": [],
   "strategic_narrative": {
-    "headline": "Focus on AI & Los - Campaign",
-    "executive_summary": "Analysis of 93 stories across 7 thematic areas. mixed momentum across the landscape. Primary attention on ai & los - campaign.",
+    "headline": "Focus on AI & LOS - Ai Ai",
+    "executive_summary": "Analysis of 93 stories across 7 thematic areas. mixed momentum across the landscape. Primary attention on ai & los - ai ai.",
     "key_shifts": [],
     "dominant_themes": [
+      "equity",
       "mental health"
     ],
     "attention_areas": [
-      "AI & Los - Campaign",
-      "AI - Ai Ai",
-      "AI - Ad"
+      "AI & LOS - Ai Ai",
+      "Super Bowl Super Bowl",
+      "AI & Los - Apple"
     ],
     "strategic_questions": [
       "What's driving technology adoption patterns?",
@@ -283,6 +325,7 @@
   },
   "macro_observations": [
     "Limited momentum suggests consolidation or quieter period",
-    "Coverage concentrated among few key players"
+    "Coverage concentrated among few key players",
+    "Strong cultural/workplace narrative emerging"
   ]
 }
