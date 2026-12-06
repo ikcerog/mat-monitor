@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-05T16:38:09.562270",
+    "generated_at": "2026-12-06T16:38:04.230925",
     "synthesis_period": "Recent period",
     "data_points": {
       "total_stories": 93,
@@ -14,22 +14,26 @@
       "narrative": "Technology adoption wave: ai & los - ai ai",
       "theme": "Technology & Innovation",
       "supporting_signals": [
-        "signal_004",
-        "signal_001"
+        "signal_002",
+        "signal_005",
+        "signal_000"
       ],
-      "story_count": 39,
+      "story_count": 45,
       "momentum": "mixed",
       "key_players": {
-        "brands": [],
+        "brands": [
+          "U.S. Bank"
+        ],
         "technologies": [
           "AI",
           "LOS",
           "Salesforce",
-          "artificial intelligence",
-          "Los"
+          "Los",
+          "artificial intelligence"
         ],
         "themes": [
-          "equity"
+          "equity",
+          "DEI"
         ]
       },
       "time_depth": "sustained",
@@ -37,49 +41,23 @@
     },
     {
       "thread_id": "thread_02",
-      "narrative": "Industry movement: super bowl super bowl",
+      "narrative": "Industry movement: ikea & article - apple",
       "theme": "Industry Dynamics",
       "supporting_signals": [
-        "signal_002",
+        "signal_004",
         "signal_006",
-        "signal_005"
-      ],
-      "story_count": 31,
-      "momentum": "mixed",
-      "key_players": {
-        "brands": [
-          "U.S. Bank"
-        ],
-        "technologies": [
-          "AI"
-        ],
-        "themes": []
-      },
-      "time_depth": "developing",
-      "outlook": "evolving"
-    },
-    {
-      "thread_id": "thread_03",
-      "narrative": "Cultural shift toward ikea & experian - real",
-      "theme": "Workplace & Culture",
-      "supporting_signals": [
-        "signal_000",
         "signal_003"
       ],
-      "story_count": 23,
+      "story_count": 37,
       "momentum": "mixed",
       "key_players": {
         "brands": [
           "IKEA",
+          "article",
           "Experian"
         ],
-        "technologies": [
-          "artificial intelligence"
-        ],
-        "themes": [
-          "mental health",
-          "DEI"
-        ]
+        "technologies": [],
+        "themes": []
       },
       "time_depth": "developing",
       "outlook": "evolving"
@@ -94,30 +72,21 @@
     },
     "housing_market_dynamics": {
       "description": "Consumer housing market trends and shifts",
-      "signals": [
-        {
-          "id": "signal_004",
-          "name": "AI & LOS - Ai Ai",
-          "story_count": 22,
-          "momentum": "stable"
-        }
-      ],
-      "story_count": 22,
-      "key_themes": [
-        "equity"
-      ]
+      "signals": [],
+      "story_count": 0,
+      "key_themes": []
     },
     "customer_experience": {
       "description": "Consumer-facing improvements and storytelling",
       "signals": [
         {
-          "id": "signal_003",
-          "name": "artificial intelligence - Attention",
-          "story_count": 11,
+          "id": "signal_000",
+          "name": "AI & artificial intelligence - Data",
+          "story_count": 10,
           "momentum": "stable"
         }
       ],
-      "story_count": 11,
+      "story_count": 10,
       "key_themes": [
         "DEI",
         "messaging"
@@ -127,25 +96,25 @@
       "description": "Enterprise culture and employee experience",
       "signals": [
         {
-          "id": "signal_004",
+          "id": "signal_002",
           "name": "AI & LOS - Ai Ai",
-          "story_count": 22,
+          "story_count": 25,
+          "momentum": "stable"
+        },
+        {
+          "id": "signal_001",
+          "name": "Anomaly & Ikea - New",
+          "story_count": 11,
           "momentum": "stable"
         },
         {
           "id": "signal_000",
-          "name": "IKEA & Experian - Real",
-          "story_count": 12,
-          "momentum": "stable"
-        },
-        {
-          "id": "signal_003",
-          "name": "artificial intelligence - Attention",
-          "story_count": 11,
+          "name": "AI & artificial intelligence - Data",
+          "story_count": 10,
           "momentum": "stable"
         }
       ],
-      "story_count": 45,
+      "story_count": 46,
       "key_themes": [
         "DEI",
         "equity",
@@ -157,39 +126,47 @@
       "description": "Broader industry changes and disruption",
       "signals": [
         {
-          "id": "signal_004",
-          "name": "AI & LOS - Ai Ai",
-          "story_count": 22,
-          "momentum": "stable"
-        },
-        {
           "id": "signal_002",
-          "name": "Super Bowl Super Bowl",
-          "story_count": 17,
+          "name": "AI & LOS - Ai Ai",
+          "story_count": 25,
           "momentum": "stable"
         },
         {
-          "id": "signal_001",
-          "name": "AI & Los - Apple",
-          "story_count": 17,
+          "id": "signal_004",
+          "name": "IKEA & article - Apple",
+          "story_count": 21,
           "momentum": "stable"
         },
         {
           "id": "signal_006",
-          "name": "AI & U.S. Bank - Bank",
-          "story_count": 9,
+          "name": "Experian - Bowl",
+          "story_count": 10,
           "momentum": "stable"
         },
         {
           "id": "signal_005",
-          "name": "AI & Anomaly - Agency",
-          "story_count": 5,
+          "name": "AI & Los - Video",
+          "story_count": 10,
+          "momentum": "stable"
+        },
+        {
+          "id": "signal_000",
+          "name": "AI & artificial intelligence - Data",
+          "story_count": 10,
+          "momentum": "stable"
+        },
+        {
+          "id": "signal_003",
+          "name": "News Ms Holiday",
+          "story_count": 6,
           "momentum": "stable"
         }
       ],
-      "story_count": 70,
+      "story_count": 82,
       "key_themes": [
-        "equity"
+        "DEI",
+        "equity",
+        "messaging"
       ]
     }
   },
@@ -216,6 +193,14 @@
       {
         "name": "U.S. Bank",
         "mentions": 1
+      },
+      {
+        "name": "Ikea",
+        "mentions": 1
+      },
+      {
+        "name": "article",
+        "mentions": 1
       }
     ],
     "key_technologies": [
@@ -237,10 +222,6 @@
       },
       {
         "name": "Salesforce",
-        "mentions": 1
-      },
-      {
-        "name": "web app",
         "mentions": 1
       }
     ],
@@ -275,36 +256,48 @@
       "key_insight": "Limited coverage in this period"
     },
     "housing_market": {
-      "signal_count": 1,
-      "story_count": 22,
-      "top_signals": [
-        "AI & LOS - Ai Ai"
-      ],
-      "momentum": "mixed",
-      "key_insight": "Market narrative centered on ai & los - ai ai"
+      "signal_count": 0,
+      "story_count": 0,
+      "top_signals": [],
+      "momentum": "stable",
+      "key_insight": "Limited coverage in this period"
     },
     "enterprise_culture": {
       "signal_count": 3,
-      "story_count": 45,
+      "story_count": 46,
       "top_signals": [
         "AI & LOS - Ai Ai",
-        "IKEA & Experian - Real",
-        "artificial intelligence - Attention"
+        "Anomaly & Ikea - New",
+        "AI & artificial intelligence - Data"
       ],
       "momentum": "mixed",
       "key_insight": "Cultural emphasis on ai & los - ai ai"
     },
     "brand_storytelling": {
       "signal_count": 1,
-      "story_count": 11,
+      "story_count": 10,
       "top_signals": [
-        "artificial intelligence - Attention"
+        "AI & artificial intelligence - Data"
       ],
       "momentum": "mixed",
-      "key_insight": "Storytelling direction: artificial intelligence - attention"
+      "key_insight": "Storytelling direction: ai & artificial intelligence - data"
     }
   },
-  "emerging_patterns": [],
+  "emerging_patterns": [
+    {
+      "pattern_type": "technology_wave",
+      "description": "Technology adoption theme across multiple signals",
+      "technologies": [
+        "AI",
+        "LOS",
+        "Salesforce",
+        "Los",
+        "artificial intelligence"
+      ],
+      "signal_count": 3,
+      "significance": "high"
+    }
+  ],
   "strategic_narrative": {
     "headline": "Focus on AI & LOS - Ai Ai",
     "executive_summary": "Analysis of 93 stories across 7 thematic areas. mixed momentum across the landscape. Primary attention on ai & los - ai ai.",
@@ -315,8 +308,8 @@
     ],
     "attention_areas": [
       "AI & LOS - Ai Ai",
-      "Super Bowl Super Bowl",
-      "AI & Los - Apple"
+      "IKEA & article - Apple",
+      "Anomaly & Ikea - New"
     ],
     "strategic_questions": [
       "What's driving technology adoption patterns?",
