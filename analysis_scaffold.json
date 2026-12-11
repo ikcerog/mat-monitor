@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-09T22:46:52.703311",
+    "generated_at": "2026-12-11T00:45:16.403691",
     "timeframe": {
       "period": "Recent period",
       "coverage_days": 7,
@@ -13,9 +13,9 @@
   "environment": {
     "macro_context": {
       "industry_landscape": [
-        "AI & LOS - Business (↑27 mentions)",
-        "artificial intelligence & AI - Tv (↑15 mentions)",
-        "AI & U.S. Bank - Bank (↑13 mentions)"
+        "AI & Collins - Media (↑21 mentions)",
+        "U.S. Bank & Truist - Year (↑16 mentions)",
+        "omnichannel & AI - New (↑16 mentions)"
       ],
       "regulatory_climate": [
         "Privacy: 3 stories"
@@ -25,297 +25,62 @@
       "growth_areas": [],
       "declining_areas": [],
       "consolidation_activity": [
-        "15 M&A/partnership announcements detected"
+        "13 M&A/partnership announcements detected"
       ]
     }
   },
   "signals": [
     {
-      "cluster_id": "signal_002",
-      "cluster_name": "AI & LOS - Business",
-      "description": "Stories featuring TD Bank, Truist, HSBC focusing on AI, LOS.",
-      "frequency": 27,
+      "cluster_id": "signal_001",
+      "cluster_name": "AI & Collins - Media",
+      "description": "Stories featuring article, Experian focusing on AI.",
+      "frequency": 21,
       "momentum": "stable",
       "confidence": "high",
-      "story_count": 27,
+      "story_count": 21,
       "first_seen": null,
       "peak_date": null,
       "outlets": [
+        "Fast Company",
+        "Adpulp",
+        "Marketing Dive - Latest News",
+        "CIO Dive - Latest News",
         "Adweek Feed",
         "VideoWeek",
-        "More About Advertising",
         "Ad Tech Daily",
-        "CIO Dive - Latest News",
-        "Marketing Dive - Latest News",
-        "Banking Dive - Latest News",
-        "Adpulp",
-        "Fast Company",
         "AdExchanger"
       ],
       "stories": [
         {
-          "title": "How CIOs can gain visibility into AI ROI",
-          "outlet": "CIO Dive - Latest News",
-          "date": "",
-          "url": "https://www.ciodive.com/news/cio-visibility-ai-roi/876878/",
-          "summary": "Tying AI to business outcomes and KPIs and knowing when to retire a project makes the value proposition of the technology clearer, Disney’s Nicole Brown said.",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "Truist aims to exit $7.5B insurance finance business",
-          "outlet": "Banking Dive - Latest News",
-          "date": "",
-          "url": "https://www.bankingdive.com/news/truist-bank-cuts-ceo-lyons-strategic-review-afco/876785/",
-          "summary": "CEO Mike Lyons said a “lack of clear strategy” led the bank into a disparate array of businesses. He aims to lay out Truist’s cost-cutting and reinvestment efforts in January.",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "After Thirty Years, KesselsKramer Closes Its Doors",
-          "outlet": "Adpulp",
-          "date": "",
-          "url": "https://www.adpulp.com/after-thirty-years-kesselskramer-closes-its-doors/",
-          "summary": "Advertising agencies go out of business every day. But what about agencies with superlative creative credentials? Do they fail on a less frequent basis? I’d like to believe that, although I don’t have",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "AI Startup Bigged Thinks Brands Need Better Creative On Meta",
+          "title": "Is Your Measurement Model Undervaluing Commerce Media?",
           "outlet": "AdExchanger",
           "date": "",
-          "url": "https://www.adexchanger.com/ai/ai-startup-bigged-thinks-brands-need-better-creative-on-meta/",
-          "summary": "Based on brand context and historical performance, Bigged predicts how a video ad will perform on Meta before it runs. The post AI Startup Bigged Thinks Brands Need Better Creative On Meta appeared fi",
+          "url": "https://www.adexchanger.com/content-studio/is-your-measurement-model-undervaluing-commerce-media/",
+          "summary": "As retail and commerce media take on a bigger role in advertisers’ media plans, it’s time to prove incremental business value. That was a central theme at the inaugural Retail + Commerce Media upfront",
           "relevance_score": 0.85
         },
         {
-          "title": "Agentic AI calls for new operating models: Forrester",
-          "outlet": "CIO Dive - Latest News",
-          "date": "",
-          "url": "https://www.ciodive.com/news/agentic-AI-needs-new-operating-frameworks/876757/",
-          "summary": "CIOs need to continuously evolve their AI controls and accountability frameworks in response to the expanding capabilities of the technology.",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "Companies see industry-specific AI as a 2027 must-have",
-          "outlet": "CIO Dive - Latest News",
-          "date": "",
-          "url": "https://www.ciodive.com/news/industry-specific-AI-seeking-ROI/876613/",
-          "summary": "Tech leaders say AI offerings that fit their industry’s regulatory needs, workflows and logic are a must going into next year, a Dataiku report found.",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "HSBC launches program to decarbonize business travel",
-          "outlet": "Banking Dive - Latest News",
-          "date": "",
-          "url": "https://www.bankingdive.com/news/hsbc-launches-program-to-decarbonize-business-travel/876844/",
-          "summary": "The London-based bank is partnering with British Airways, Cathay Pacific and Shell Aviation to back sustainable aviation fuel and address emissions associated with its business flights.",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "Mastercard clutches Capital One cards",
-          "outlet": "Banking Dive - Latest News",
-          "date": "",
-          "url": "https://www.bankingdive.com/news/mastercard-capital-one-credit-cards-discover/876643/",
-          "summary": "The card network wants to retain as much Capital One card business as possible, but the bank has other options now that it owns the Discover network.",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "Ad growth for 2026 gets an upgrade, but resilience will be tested",
+          "title": "How Lowe’s is uniting loyalty, retail media and more to spur growth",
           "outlet": "Marketing Dive - Latest News",
           "date": "",
-          "url": "https://www.marketingdive.com/news/ad-growth-for-2026-gets-an-upgrade-but-resilience-will-be-tested/876558/",
-          "summary": "WPP Media issued a significant boost to its outlook for the year, but foresees cooling industry growth and a raft of risks tied to the rise of AI.",
+          "url": "https://www.marketingdive.com/news/how-lowes-is-uniting-loyalty-retail-media-and-more-to-spur-growth/876848/",
+          "summary": "At the retailer’s investor day, CMO Jen Wilson spoke about how marketing is key to growing share of the $1 trillion U.S. home improvement market.",
           "relevance_score": 0.85
         },
         {
-          "title": "From First Purchase to Lifelong Brand Loyalty: 7 Creative and Marketing Leaders on Building Communities",
+          "title": "Meta’s Nicola Mendelsohn on Ad Pricing, Muse Growth, and Agentic Commerce",
           "outlet": "Adweek Feed",
           "date": "",
-          "url": "https://www.adweek.com/brand-marketing/from-first-purchase-to-lifelong-brand-loyalty-7-creative-and-marketing-leaders-on-building-communities/",
-          "summary": "Plus, how data, AI, and audience segmentation are reshaping customer engagement and repeat purchase strategies.",
-          "relevance_score": 0.85
-        }
-      ],
-      "entities": {
-        "brands": [
-          "TD Bank",
-          "Truist",
-          "HSBC"
-        ],
-        "agencies": [],
-        "technologies": [
-          "AI",
-          "LOS"
-        ],
-        "companies": [],
-        "people": [],
-        "locations": [],
-        "products": [],
-        "metrics": [
-          "ROI"
-        ],
-        "cultural_themes": [],
-        "storytelling_themes": [],
-        "housing_terms": []
-      },
-      "related_buzzwords": [
-        "ai",
-        "business",
-        "ai ai",
-        "industry",
-        "need"
-      ]
-    },
-    {
-      "cluster_id": "signal_001",
-      "cluster_name": "artificial intelligence & AI - Tv",
-      "description": "Coverage of artificial intelligence, AI.",
-      "frequency": 15,
-      "momentum": "stable",
-      "confidence": "high",
-      "story_count": 15,
-      "first_seen": null,
-      "peak_date": null,
-      "outlets": [
-        "Adweek Feed",
-        "VideoWeek",
-        "Ad Tech Daily",
-        "Marketing Dive - Latest News",
-        "Banking Dive - Latest News",
-        "Adpulp",
-        "Fast Company",
-        "AdExchanger"
-      ],
-      "stories": [
-        {
-          "title": "Wurl and TVision Unveil New Report Linking Emotion Alignment to Higher Ad Attention on Streaming TV",
-          "outlet": "Ad Tech Daily",
-          "date": "",
-          "url": "https://adtechdaily.com/2025/08/29/wurl-and-tvision-unveil-new-report-linking-emotion-alignment-to-higher-ad-attention-on-streaming-tv/",
-          "summary": "First-of-its-kind analysis shows ads that are emotionally aligned with surrounding content consistently capture greater attention and drive performance PALO ALTO, Calif. — Wurl, a leader in the stream",
+          "url": "https://www.adweek.com/media/metas-nicola-mendelsohn-on-ads-pricing-muse-growth-and-agentic-commerce/",
+          "summary": "Meta's global business head explained why ads aren't coming to Muse just yet, and WPP Media is projecting a $1.3 trillion year for global advertising.",
           "relevance_score": 0.85
         },
         {
-          "title": "Magnite Buys Yospace To Bring Better Programmatic Ads To Live Sports",
-          "outlet": "AdExchanger",
-          "date": "",
-          "url": "https://www.adexchanger.com/tv/magnite-buys-yospace-to-bring-better-programmatic-ads-to-live-sports/",
-          "summary": "Sell-side ad platform Magnite announced on Tuesday it’s acquiring Yospace, a UK-based server-side ad insertion company. Magnite expects to close the deal in January. Yospace specializes in dynamic ad ",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "Local Doesn’t Mean Small: Premion’s Jay Donovan on Winning Streaming TV in 2027",
-          "outlet": "AdExchanger",
-          "date": "",
-          "url": "https://www.adexchanger.com/inside-the-stack/premions-jay-donovan-on-winning-streaming-tv-in-2027/",
-          "summary": "Premion’s VP of Digital Sales, Jay Donovan, on why 73% of advertisers are increasing streaming TV spend in 2027, why local targeting still depends on scale, and why AI optimization needs human strateg",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "ITV Opens Up Programmatic Sales with Index Exchange Partnership",
+          "title": "How AI is Helping Balance Media and Marketing KPIs",
           "outlet": "VideoWeek",
           "date": "",
-          "url": "https://videoweek.com/2026/12/07/itv-opens-up-programmatic-sales-with-index-exchange-partnership/",
-          "summary": "UK broadcaster ITV announced this morning that it has chosen Index Exchange as its supply-side partner, powering programmatic sales of inventory across ITV's own ad-funded streaming service ITVX. Simu",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "Advertisers undervalued creator media by $50B in 2026: Comscore",
-          "outlet": "Marketing Dive - Latest News",
-          "date": "",
-          "url": "https://www.marketingdive.com/news/advertisers-undervalued-creator-media-by-50b-in-2026-comscore/876519/",
-          "summary": "An analysis from the measurement platform underscores the value creators offer over traditional advertising around loyalty, attention and exposure.",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "These Democratic Candidates for US Senate Have My Attention and One of Them Has My Vote",
-          "outlet": "Adpulp",
-          "date": "",
-          "url": "https://www.adpulp.com/these-democratic-candidates-for-us-senate-have-my-attention-and-one-of-them-has-my-vote/",
-          "summary": "AdImpact projects that the 2026 election cycle will reach $11.6 billion in spending, making it the most expensive on record. It’s hard for me to comprehend how large that number is. I know it’s the ki",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "Expect The TV Industry To Keep Hitching Its Wagon To New Advertising Channels In 2027",
-          "outlet": "AdExchanger",
-          "date": "",
-          "url": "https://www.adexchanger.com/streamlined/expect-the-tv-industry-to-keep-hitching-its-wagon-to-new-advertising-channels-in-2027/",
-          "summary": "WPP Media’s latest end of year forecast, which the agency released earlier this week, has some interesting tidbits of information for the TV advertising industry. The post Expect The TV Industry To Ke",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "Sevio Releases 2025 Programmatic Monetization Performance Report for Financial Audience Publishers",
-          "outlet": "Ad Tech Daily",
-          "date": "",
-          "url": "https://adtechdaily.com/2026/03/06/sevio-releases-2025-programmatic-monetization-performance-report-for-financial-audience-publishers/",
-          "summary": "Sevio, a programmatic advertising infrastructure provider for financial audiences and blockchain publishers, has officially released its State of Financial Publishers (2025): Programmatic Monetization",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "Week in Charts: Google’s Dan Taylor Responds to YouTube Rumours, Linear TV Inflation Soars in UK and Germany, and Magazines See Major Ad Losses",
-          "outlet": "VideoWeek",
-          "date": "",
-          "url": "https://videoweek.com/2026/12/08/week-in-charts-googles-dan-taylor-responds-to-youtube-rumours-linear-tv-inflation-soars-in-uk-and-germany-and-magazines-see-major-ad-losses/",
-          "summary": "In this week's Week in Charts, Google's Dan Taylor responds to YouTube rumours, linear TV inflation soars in the UK and Germany, and magazines see major ad losses. To have Week in Charts delivered to ",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "The best campaigns of 2026 show how brands are listening to consumers",
-          "outlet": "Marketing Dive - Latest News",
-          "date": "",
-          "url": "https://www.marketingdive.com/news/the-best-campaigns-of-2026-show-how-brands-are-listening-to-consumers/876346/",
-          "summary": "Superlative work from brands including Burger King, Coach and Coke showed marketers building for the long term rather than chasing quick hits of attention.",
-          "relevance_score": 0.85
-        }
-      ],
-      "entities": {
-        "brands": [],
-        "agencies": [],
-        "technologies": [
-          "artificial intelligence",
-          "AI"
-        ],
-        "companies": [],
-        "people": [],
-        "locations": [],
-        "products": [],
-        "metrics": [],
-        "cultural_themes": [],
-        "storytelling_themes": [],
-        "housing_terms": []
-      },
-      "related_buzzwords": [
-        "tv",
-        "attention",
-        "streaming",
-        "programmatic",
-        "week"
-      ]
-    },
-    {
-      "cluster_id": "signal_000",
-      "cluster_name": "AI & U.S. Bank - Bank",
-      "description": "Stories featuring U.S. Bank focusing on AI.",
-      "frequency": 13,
-      "momentum": "stable",
-      "confidence": "high",
-      "story_count": 13,
-      "first_seen": null,
-      "peak_date": null,
-      "outlets": [
-        "Adweek Feed",
-        "CIO Dive - Latest News",
-        "Marketing Dive - Latest News",
-        "Banking Dive - Latest News",
-        "Adpulp",
-        "Fast Company",
-        "AdExchanger"
-      ],
-      "stories": [
-        {
-          "title": "Amazon ups bet on creators with multiyear Kai Cenat content, ads deal",
-          "outlet": "Marketing Dive - Latest News",
-          "date": "",
-          "url": "https://www.marketingdive.com/news/amazon-ups-bet-on-creators-with-multiyear-kai-cenat-content-ads-deal/876798/",
-          "summary": "Twitch’s top streamer will look to expand his business through original series, specials and livestreamed tentpole events across Amazon’s platforms.",
+          "url": "https://videoweek.com/2026/12/09/how-ai-is-helping-balance-media-and-marketing-kpis/",
+          "summary": "One of the impacts AI is having on advertising is helping advertisers balance media KPIs and marketing KPIs, says Hamza Kourimate, Chief Marketing Officer at Dailymotion. Marketing KPIs show how a cam",
           "relevance_score": 0.85
         },
         {
@@ -327,388 +92,11 @@
           "relevance_score": 0.85
         },
         {
-          "title": "Google Wants To Reinvent The Search Ad Wheel; Amazon Is Losing The AI Shopping Race",
-          "outlet": "AdExchanger",
-          "date": "",
-          "url": "https://www.adexchanger.com/daily-news-roundup/wednesday-09122026/",
-          "summary": "Something New Under The Sun Bad news for advertisers with Privacy Sandbox PTSD: Google is experimenting with changes to its ad platform again. This time, it’s “reinventing the advertising experience” ",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "This parody prediction market reveals how our financial system has ignored climate change at everyone’s peril",
-          "outlet": "Fast Company",
-          "date": "",
-          "url": "https://www.fastcompany.com/91655595/this-parody-prediction-market-reveals-how-our-financial-system-ignores-climate-change-at-everyones-peril",
-          "summary": "If you make a bet on Kalshi about whether 2026 will be among the hottest years on record, or if a Category 4 hurricane will hit Florida this year, you could, potentially, make some money. But if you t",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "Taco Bell’s CMO on turning customer obsessions into marketing gold",
-          "outlet": "Marketing Dive - Latest News",
-          "date": "",
-          "url": "https://www.marketingdive.com/news/taco-bells-cmo-on-turning-customer-obsessions-into-marketing-gold/876359/",
-          "summary": "Luis Restrepo digs into how the brand is working to transcend the QSR category through fandom, musical collaborations and its own live events.",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "Lufthansa Group Brings More Ads to Its Passengers, Starting With the Most Affluent",
-          "outlet": "Adweek Feed",
-          "date": "",
-          "url": "https://www.adweek.com/commerce/lufthansa-group-brings-more-ads-to-its-passengers-starting-with-the-most-affluent/",
-          "summary": "The German airline is also betting big on Starlink's Wi-Fi.",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "A bank exec who’s also a classical musician",
-          "outlet": "Banking Dive - Latest News",
-          "date": "",
-          "url": "https://www.bankingdive.com/news/a-bank-exec-whos-also-a-classical-musician/876845/",
-          "summary": "Mark Salatino spent 15 years playing trombone professionally. Now, he keeps two teams working in sync at U.S. Bank.",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "Ex-House speaker Paul Ryan joins JPMorgan’s board",
-          "outlet": "Banking Dive - Latest News",
-          "date": "",
-          "url": "https://www.bankingdive.com/news/former-house-speaker-paul-ryan-joins-jpmorgan-board-risk-committee/876705/",
-          "summary": "JPMorgan appointed the onetime candidate for U.S. vice president to the bank’s risk committee.",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "Unbanked households dip to 4.1%, FDIC finds",
-          "outlet": "Banking Dive - Latest News",
-          "date": "",
-          "url": "https://www.bankingdive.com/news/fdic-survey-unbanked-fintech-credit-checking-savings-accounts-cash/876580/",
-          "summary": "Use of fintech apps and prepaid cards has increased, the agency noted in its biennial survey. But the previously used “underbanked” category is absent, as is any breakdown by race or ethnicity.",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "The Farmer’s Dog doubles down on sports marketing with WNBA’s A’ja Wilson",
-          "outlet": "Marketing Dive - Latest News",
-          "date": "",
-          "url": "https://www.marketingdive.com/news/the-farmers-dog-doubles-down-on-sports-marketing-with-wnbas-aja-wilson/876766/",
-          "summary": "The Las Vegas Aces superstar appeared on the brand’s content series “Dog Person Bingo” to promote the partnership.",
-          "relevance_score": 0.85
-        }
-      ],
-      "entities": {
-        "brands": [
-          "U.S. Bank"
-        ],
-        "agencies": [],
-        "technologies": [
-          "AI"
-        ],
-        "companies": [],
-        "people": [],
-        "locations": [],
-        "products": [],
-        "metrics": [],
-        "cultural_themes": [],
-        "storytelling_themes": [],
-        "housing_terms": []
-      },
-      "related_buzzwords": [
-        "bank",
-        "organizations",
-        "category",
-        "series",
-        "amazon"
-      ]
-    },
-    {
-      "cluster_id": "signal_006",
-      "cluster_name": "IKEA & Experian - Year",
-      "description": "Stories featuring IKEA, Experian focusing on AI.",
-      "frequency": 12,
-      "momentum": "stable",
-      "confidence": "high",
-      "story_count": 12,
-      "first_seen": null,
-      "peak_date": null,
-      "outlets": [
-        "Adweek Feed",
-        "VideoWeek",
-        "Ad Tech Daily",
-        "Marketing Dive - Latest News",
-        "Banking Dive - Latest News",
-        "Adpulp",
-        "Fast Company"
-      ],
-      "stories": [
-        {
-          "title": "Overwolf Expands European Presence with Former Activision Blizzard Executive to Accelerate Brand Partnership Growth",
-          "outlet": "Ad Tech Daily",
-          "date": "",
-          "url": "https://adtechdaily.com/2025/08/28/overwolf-expands-european-presence-with-former-activision-blizzard-executive-to-accelerate-brand-partnership-growth/",
-          "summary": "Business has grown by 385% since entering the EU market one year ago Overwolf Ads, a world-leading platform empowering brands and advertisers to reach over 100 million monthly gamers, today announced ",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "The 10 Biggest Brand Controversies of 2026: Neutrogena, Novig, Target &amp; More",
-          "outlet": "Adweek Feed",
-          "date": "",
-          "url": "https://www.adweek.com/brand-marketing/the-10-biggest-brand-controversies-of-2026-neutrogena-novig-target-more/",
-          "summary": "From marketing missteps to product recalls, these brand stumbles defined the year.",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "Vevo to Shut Down Operations Next Year",
-          "outlet": "VideoWeek",
-          "date": "",
-          "url": "https://videoweek.com/2026/12/09/vevo-to-shut-down-operations-next-year/",
-          "summary": "Music video distributor Vevo is shutting down operations by March 30th next year, the company has announced, seventeen years after first coming to market. Sony Music and Universal Music Group, Vevo's ",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "Perion Partners with KT Corporation and NHN AD to Drive New Advertising Revenue in Korea’s High-Growth Programmatic Market",
-          "outlet": "Ad Tech Daily",
-          "date": "",
-          "url": "https://adtechdaily.com/2025/08/26/perion-partners-with-kt-corporation-and-nhn-ad-to-drive-new-advertising-revenue-in-koreas-high-growth-programmatic-market/",
-          "summary": "KT Taps Perion to Attract Global Advertisers; NHN AD Expands Access to Korean Premium Media NEW YORK & TEL AVIV, Israel — Perion Network Ltd. (NASDAQ & TASE: PERI), a leader in advanced technology sol",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "Barack Obama’s 2026 playlist includes an ICE protest song",
-          "outlet": "Fast Company",
-          "date": "",
-          "url": "https://www.fastcompany.com/91655725/barack-obama-2026-playlist-includes-ice-protest-song-bruce-springsteen-streets-of-minneapolis",
-          "summary": "It’s that time of the year, when the two biggest year-in-review playlists drop: Yes, we’re talking about that one from Spotify Wrapped, and that other one from Barack Obama—which just happens to inclu",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "How Lowe’s is uniting loyalty, retail media and more to spur growth",
-          "outlet": "Marketing Dive - Latest News",
-          "date": "",
-          "url": "https://www.marketingdive.com/news/how-lowes-is-uniting-loyalty-retail-media-and-more-to-spur-growth/876848/",
-          "summary": "Functions overseen by the CMO are part of the retailer’s efforts to grow share of the $1 trillion U.S. home improvement market.",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "A Real Nigerian Prince Pitches New Vaseline Authenticator",
+          "title": "After Thirty Years, KesselsKramer Closes Its Doors",
           "outlet": "Adpulp",
           "date": "",
-          "url": "https://www.adpulp.com/a-real-nigerian-prince-pitches-new-vaseline-authenticator/",
-          "summary": "With so much signal jamming, disinformation, spam, and outright fakery flooding the market today, it’s increasingly hard to tell fiction from fact. Here’s something that is painfully real: the global ",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "Readpeak Turbo Charges Leadership Team with Top Talent from Pinterest, Hearst, and The Trade Desk as It Accelerates European Expansion",
-          "outlet": "Ad Tech Daily",
-          "date": "",
-          "url": "https://adtechdaily.com/2025/10/17/readpeak-turbo-charges-leadership-team-with-top-talent-from-pinterest-hearst-and-the-trade-desk-as-it-accelerates-european-expansion/",
-          "summary": "Native adtech scale-up makes a trio of senior appointments across the UK and France Readpeak, the leading programmatic native advertising platform, trusted by brands including IKEA, BMW, and Bosch, ha",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "PurpleLab Expands the Healthcare Advertising Ecosystem with Consecutive Strategic Partnerships",
-          "outlet": "Ad Tech Daily",
-          "date": "",
-          "url": "https://adtechdaily.com/2025/09/30/purplelab-expands-the-healthcare-advertising-ecosystem-with-consecutive-strategic-partnerships/",
-          "summary": "The healthcare analytics company partnered with Experian, DeepIntent, InsightsRx, and Comscore to deliver scale, precision, privacy-conscious targeting, and real-time measurement for pharmaceutical ad",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "6sense Expands Executive Team to Scale Innovation and Advance Leadership in AI-Powered Revenue Marketing",
-          "outlet": "Ad Tech Daily",
-          "date": "",
-          "url": "https://adtechdaily.com/2025/08/27/6sense-expands-executive-team-to-scale-innovation-and-advance-leadership-in-ai-powered-revenue-marketing/",
-          "summary": "SAN FRANCISCO — 6sense®, the first AI-powered revenue marketing platform, today announced three strategic executive appointments: Tim O’Neil as Chief Sales Officer, Amir Ravandoust as Chief Operating ",
-          "relevance_score": 0.85
-        }
-      ],
-      "entities": {
-        "brands": [
-          "IKEA",
-          "Experian"
-        ],
-        "agencies": [],
-        "technologies": [
-          "AI"
-        ],
-        "companies": [],
-        "people": [],
-        "locations": [],
-        "products": [],
-        "metrics": [],
-        "cultural_themes": [],
-        "storytelling_themes": [],
-        "housing_terms": []
-      },
-      "related_buzzwords": [
-        "year",
-        "market",
-        "world",
-        "brand",
-        "growth"
-      ]
-    },
-    {
-      "cluster_id": "signal_003",
-      "cluster_name": "Collins & Anomaly - Campaign",
-      "description": "Cluster of related stories.",
-      "frequency": 11,
-      "momentum": "stable",
-      "confidence": "high",
-      "story_count": 11,
-      "first_seen": null,
-      "peak_date": null,
-      "outlets": [
-        "Adweek Feed",
-        "VideoWeek",
-        "More About Advertising",
-        "Marketing Dive - Latest News",
-        "Adpulp",
-        "Fast Company"
-      ],
-      "stories": [
-        {
-          "title": "No More Wrestling Ad Campaign Features A Lot More Wrestling",
-          "outlet": "Adpulp",
-          "date": "",
-          "url": "https://www.adpulp.com/no-more-wrestling-ad-campaign-features-a-lot-more-wrestling/",
-          "summary": "Packaging improvements help create a better brand experiences, but these sort of upgrades rarely get the attention that a smart advertising campaign provides. Of course, Chupa Cups isn’t your everyday",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "Marriott International Chooses Leo New York for Centennial Campaign",
-          "outlet": "Adweek Feed",
-          "date": "",
-          "url": "https://www.adweek.com/agencies/marriott-international-chooses-leo-new-york-for-centennial-campaign/",
-          "summary": "The 100th anniversary celebration will center on guests' experiences over the past century.",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "Better Healthcare Delivered—In SE Alaska It’s All in Black and White",
-          "outlet": "Adpulp",
-          "date": "",
-          "url": "https://www.adpulp.com/better-healthcare-delivered-in-se-alaska-its-all-in-black-and-white/",
-          "summary": "Southeast Alaska Regional Health Consortium is a non-profit medical, dental, vision and mental health organization serving the residents of Southeast Alaska. In this new healthcare campaign from R&R p",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "Expedia helps ‘Emily in Paris’ tour Europe in whimsical new ads",
-          "outlet": "Marketing Dive - Latest News",
-          "date": "",
-          "url": "https://www.marketingdive.com/news/expedia-helps-emily-in-paris-tour-europe-in-whimsical-new-ads/876656/",
-          "summary": "A co-branded campaign timed to the show’s sixth and final season shows off the travel-booking site’s tools with help from star Lily Collins.",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "Why Ro gave Mindy Kaling creative control on a GLP-1 ad campaign",
-          "outlet": "Marketing Dive - Latest News",
-          "date": "",
-          "url": "https://www.marketingdive.com/news/why-ro-gave-mindy-kaling-creative-control-on-a-glp-1-ad-campaign/876299/",
-          "summary": "The telehealth company has made big bets around celebrity-led marketing, including a Super Bowl debut that featured Serena Williams.",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "VW’s longevity play puts a new twist on ‘if only everything in life’ classic line",
-          "outlet": "More About Advertising",
-          "date": "",
-          "url": "https://www.moreaboutadvertising.com/vws-longevity-play-puts-a-new-twist-on-if-only-everything-in-life-classic-line/?utm_source=rss&utm_medium=rss&utm_campaign=vws-longevity-play-puts-a-new-twist-on-if-only-everything-in-life-classic-line",
-          "summary": "DDB Paris has delved into Volkswagen’s past to put a very modern twist on the old idea that your VW […] The post VW’s longevity play puts a new twist on ‘if only everything in life’ classic line appea",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "Wildlife Photographer Takes Jeep Cherokee Hybrid Deep In the Woods",
-          "outlet": "Adpulp",
-          "date": "",
-          "url": "https://www.adpulp.com/wildlife-photographer-takes-jeep-cherokee-hybrid-deep-in-the-woods/",
-          "summary": "Jeep is launching a wildlife print campaign for the all-new 2026 Jeep Cherokee Hybrid shot entirely in nature, where the vehicle’s hybrid technology helped make the intimate images possible. Created b",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "Ally Turns Worried Worker Into Successful Shopper",
-          "outlet": "Adpulp",
-          "date": "",
-          "url": "https://www.adpulp.com/ally-turns-worried-worker-into-successful-shopper/",
-          "summary": "I’m intrigued by how members of Gen Z see their future, socially, economically, and politically, and how this new campaign from Ally (and their agency, Anomaly LA) portrays their thinking and concerns",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "Signal-Based CTV Buying Helps Advertisers Start with Their ‘Why’",
-          "outlet": "VideoWeek",
-          "date": "",
-          "url": "https://videoweek.com/2026/12/07/signal-based-ctv-buying-helps-advertisers-start-with-their-why/",
-          "summary": "It's important when spinning up a campaign for an advertiser to figure out their 'why', says Lisa Kalyuzhny, VP Sales, EMEA at Nexxen — what is the outcome they're really looking for? Through this len",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "Elon Musk’s best idea in decades: an Airstream that drives itself",
-          "outlet": "Fast Company",
-          "date": "",
-          "url": "https://www.fastcompany.com/91655148/elon-musks-best-idea-in-decades-an-airstream-that-drives-itself",
-          "summary": "Elon Musk wants to go camping without touching a steering wheel. While answering a question about the Robovan in the Tesla’s December shareholder meeting, he mused about something much better than his",
-          "relevance_score": 0.85
-        }
-      ],
-      "entities": {
-        "brands": [],
-        "agencies": [
-          "Collins",
-          "Anomaly"
-        ],
-        "technologies": [],
-        "companies": [],
-        "people": [],
-        "locations": [],
-        "products": [],
-        "metrics": [],
-        "cultural_themes": [
-          "mental health"
-        ],
-        "storytelling_themes": [],
-        "housing_terms": []
-      },
-      "related_buzzwords": [
-        "campaign",
-        "new",
-        "better",
-        "experiences",
-        "ad campaign"
-      ]
-    },
-    {
-      "cluster_id": "signal_005",
-      "cluster_name": "article & AI - Media",
-      "description": "Stories featuring article, U.S. Bank focusing on AI.",
-      "frequency": 10,
-      "momentum": "stable",
-      "confidence": "high",
-      "story_count": 10,
-      "first_seen": null,
-      "peak_date": null,
-      "outlets": [
-        "VideoWeek",
-        "More About Advertising",
-        "CIO Dive - Latest News",
-        "Fast Company",
-        "AdExchanger"
-      ],
-      "stories": [
-        {
-          "title": "How a Merged Media Group Should Decide Which Ad Stack Survives",
-          "outlet": "VideoWeek",
-          "date": "",
-          "url": "https://videoweek.com/2026/12/03/how-a-merged-media-group-should-decide-which-ad-stack-survives/",
-          "summary": "The recent wave of media consolidation has raised the question of which ad tech stacks survive the merger, and how groups should decide on the technology to keep. Anastasia-Nikita Bansal, CEO at TeqBl",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "Omar Oakes: Ad agency pitch theatre is not a sport, but a beauty contest",
-          "outlet": "More About Advertising",
-          "date": "",
-          "url": "https://www.moreaboutadvertising.com/omar-oakes-ad-agency-pitch-theatre-is-not-a-sport-but-a-beauty-contest-2/?utm_source=rss&utm_medium=rss&utm_campaign=omar-oakes-ad-agency-pitch-theatre-is-not-a-sport-but-a-beauty-contest-2",
-          "summary": "Ad agencies love to talk about pitching like it’s sport: winners, losers, league tables. Last week’s PepsiCo/Coca-Cola global media account […] The post Omar Oakes: Ad agency pitch theatre is not a sp",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "Is Your Measurement Model Undervaluing Commerce Media?",
-          "outlet": "AdExchanger",
-          "date": "",
-          "url": "https://www.adexchanger.com/content-studio/is-your-measurement-model-undervaluing-commerce-media/",
-          "summary": "As retail and commerce media take on a bigger role in advertisers’ media plans, it’s time to prove incremental business value. That was a central theme at the inaugural Retail + Commerce Media upfront",
+          "url": "https://www.adpulp.com/after-thirty-years-kesselskramer-closes-its-doors/",
+          "summary": "Advertising agencies go out of business every day. But what about agencies with superlative creative credentials? Do they fail on a less frequent basis? I’d like to believe that, although I don’t have",
           "relevance_score": 0.85
         },
         {
@@ -720,11 +108,136 @@
           "relevance_score": 0.85
         },
         {
-          "title": "Inside Stagwell’s Evolving Owned Media Strategy As AI Reshapes Agency-Media Relations",
+          "title": "Vecima to Highlight Efficient, AI-powered Video Streaming and Innovative Monetization Solutions at IBC 2025",
+          "outlet": "Ad Tech Daily",
+          "date": "",
+          "url": "https://adtechdaily.com/2025/08/28/vecima-to-highlight-efficient-ai-powered-video-streaming-and-innovative-monetization-solutions-at-ibc-2025/",
+          "summary": "VICTORIA, British Columbia — Vecima Networks Inc. (TSX: VCM) today announced its MediaScale™ solution line-up for IBC 2025 in Amsterdam, highlighting multiple video industry innovations, including Key",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "Why AI and Established Industry Norms Go Hand-in-Hand in Measurement",
+          "outlet": "VideoWeek",
+          "date": "",
+          "url": "https://videoweek.com/2026/12/04/why-ai-and-established-industry-norms-go-hand-in-hand-in-measurement/",
+          "summary": "There's certainly a role for AI in measurement, says Ryan Storrar, President, Media Management and Delivery at WPP Media, but there's also still a big role for established industry tools like marketin",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "Expect The TV Industry To Keep Hitching Its Wagon To New Advertising Channels In 2027",
           "outlet": "AdExchanger",
           "date": "",
-          "url": "https://www.adexchanger.com/agencies/inside-stagwells-evolving-owned-media-strategy-as-ai-reshapes-agency-media-relations/",
-          "summary": "Following two major publisher-side acquisitions in the past three months, it’s safe to say Stagwell is getting serious about its owned media strategy. The ad agency holding company acquired the B2B po",
+          "url": "https://www.adexchanger.com/streamlined/expect-the-tv-industry-to-keep-hitching-its-wagon-to-new-advertising-channels-in-2027/",
+          "summary": "WPP Media’s latest end of year forecast, which the agency released earlier this week, has some interesting tidbits of information for the TV advertising industry. The post Expect The TV Industry To Ke",
+          "relevance_score": 0.85
+        }
+      ],
+      "entities": {
+        "brands": [
+          "article",
+          "Experian"
+        ],
+        "agencies": [
+          "Collins"
+        ],
+        "technologies": [
+          "AI"
+        ],
+        "companies": [],
+        "people": [],
+        "locations": [],
+        "products": [],
+        "metrics": [
+          "affordability",
+          "mortgage rate"
+        ],
+        "cultural_themes": [],
+        "storytelling_themes": [],
+        "housing_terms": [
+          "housing market"
+        ]
+      },
+      "related_buzzwords": [
+        "media",
+        "marketing",
+        "commerce",
+        "industry",
+        "advertising"
+      ]
+    },
+    {
+      "cluster_id": "signal_005",
+      "cluster_name": "U.S. Bank & Truist - Year",
+      "description": "Stories featuring U.S. Bank, Truist, HSBC.",
+      "frequency": 16,
+      "momentum": "stable",
+      "confidence": "high",
+      "story_count": 16,
+      "first_seen": null,
+      "peak_date": null,
+      "outlets": [
+        "Fast Company",
+        "Marketing Dive - Latest News",
+        "Banking Dive - Latest News",
+        "VideoWeek",
+        "Adweek Feed",
+        "AdExchanger"
+      ],
+      "stories": [
+        {
+          "title": "TF1 Announces M6 Merger in Latest Consolidation Attempt",
+          "outlet": "VideoWeek",
+          "date": "",
+          "url": "https://videoweek.com/2026/12/10/tf1-announces-m6-merger-in-latest-acquisition-attempt/",
+          "summary": "More than four years after TF1 and M6 abandoned their merger plans, the French broadcasters are trying for a tie-up once again. On Wednesday the groups revealed that TF1 parent company Bouygues has si",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "Upstate NY bank to buy Adirondack-region peer",
+          "outlet": "Banking Dive - Latest News",
+          "date": "",
+          "url": "https://www.bankingdive.com/news/pioneer-bank-buy-champlain-adirondack-ny-albany/876981/",
+          "summary": "Pioneer Bancorp’s proposed purchase of Champlain Bank is its second deal announced this year and a “natural geographic expansion” for the acquiring lender.",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "Illinois credit union to buy Chicago-area bank",
+          "outlet": "Banking Dive - Latest News",
+          "date": "",
+          "url": "https://www.bankingdive.com/news/illinois-credit-union-buy-chicago-area-bank/876675/",
+          "summary": "Buying $150 million-asset Heritage Bank of Schaumburg would give University of Illinois Community Credit Union an entrance into Chicagoland. The deal marks the 13th proposed credit union acquisition o",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "Amazon ups bet on creators with multiyear Kai Cenat content, ads deal",
+          "outlet": "Marketing Dive - Latest News",
+          "date": "",
+          "url": "https://www.marketingdive.com/news/amazon-ups-bet-on-creators-with-multiyear-kai-cenat-content-ads-deal/876798/",
+          "summary": "Twitch’s top streamer will look to expand his business through original series, specials and livestreamed tentpole events across Amazon’s platforms.",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "Dove Men Returns to Super Bowl For the First Time in 12 Years",
+          "outlet": "Adweek Feed",
+          "date": "",
+          "url": "https://www.adweek.com/brand-marketing/dove-men-returns-to-super-bowl-for-the-first-time-in-12-years/",
+          "summary": "Dove Men will air a 30-second ad during Super Bowl 61 introducing its 'next chapter.'",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "2027 Will Be Full Of Curveballs",
+          "outlet": "AdExchanger",
+          "date": "",
+          "url": "https://www.adexchanger.com/the-big-story/2027-will-be-full-of-curveballs/",
+          "summary": "Ad revenue could grow 8.5% next year. Or brands will spend time fending off cyberattacks, El Niño, digital blackouts and supply chain breakdowns. Welcome to the age of “radical uncertainty.” Plus: Sta",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "Vevo to Shut Down Operations Next Year",
+          "outlet": "VideoWeek",
+          "date": "",
+          "url": "https://videoweek.com/2026/12/09/vevo-to-shut-down-operations-next-year/",
+          "summary": "Music video distributor Vevo is shutting down operations by March 30th next year, the company has announced, seventeen years after first coming to market. Sony Music and Universal Music Group, Vevo's ",
           "relevance_score": 0.85
         },
         {
@@ -744,37 +257,400 @@
           "relevance_score": 0.85
         },
         {
-          "title": "How Monique Priestley Won An Unlikely Vermont State Senate Race As A Privacy Lawmaker",
-          "outlet": "AdExchanger",
+          "title": "A bank exec who’s also a classical musician",
+          "outlet": "Banking Dive - Latest News",
           "date": "",
-          "url": "https://www.adexchanger.com/privacy/how-monique-priestley-won-an-unlikely-vermont-state-senate-race-as-a-privacy-lawmaker/",
-          "summary": "The LinkedIn ad tech scene may be the butt of many a joke. But it has proven real-world attribution. At least for Monique Priestley, a legislator in the Vermont statehouse for the past four years who,",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "The IRS just made a controversial change to your tax return. Now the agency is being taken to court",
-          "outlet": "Fast Company",
-          "date": "",
-          "url": "https://www.fastcompany.com/91655610/the-irs-just-made-a-controversial-change-to-your-tax-return-now-its-being-taken-to-court",
-          "summary": "The Internal Revenue Service released the official 2026 personal income tax forms last week, which include a controversial question about citizenship. The move has already sparked a lawsuit, filed Wed",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "U.S. Bank names new chief information and tech officer",
-          "outlet": "CIO Dive - Latest News",
-          "date": "",
-          "url": "https://www.ciodive.com/news/us-bank-new-chief-information-tech-officer/876532/",
-          "summary": "Shankar Arumugavelu, who spent 31 years at Verizon, will join the Minneapolis-based lender late this month.",
+          "url": "https://www.bankingdive.com/news/a-bank-exec-whos-also-a-classical-musician/876845/",
+          "summary": "Mark Salatino spent 15 years playing trombone professionally. Now, he keeps two teams working in sync at U.S. Bank.",
           "relevance_score": 0.85
         }
       ],
       "entities": {
         "brands": [
-          "article",
-          "U.S. Bank"
+          "U.S. Bank",
+          "Truist",
+          "HSBC"
         ],
         "agencies": [],
+        "technologies": [],
+        "companies": [],
+        "people": [],
+        "locations": [],
+        "products": [],
+        "metrics": [
+          "interest rate"
+        ],
+        "cultural_themes": [],
+        "storytelling_themes": [],
+        "housing_terms": []
+      },
+      "related_buzzwords": [
+        "bank",
+        "year",
+        "business",
+        "credit",
+        "deal"
+      ]
+    },
+    {
+      "cluster_id": "signal_006",
+      "cluster_name": "omnichannel & AI - New",
+      "description": "Coverage of omnichannel, AI.",
+      "frequency": 16,
+      "momentum": "stable",
+      "confidence": "high",
+      "story_count": 16,
+      "first_seen": null,
+      "peak_date": null,
+      "outlets": [
+        "Fast Company",
+        "Adpulp",
+        "More About Advertising",
+        "Adweek Feed",
+        "VideoWeek",
+        "Ad Tech Daily",
+        "AdExchanger"
+      ],
+      "stories": [
+        {
+          "title": "Omar Oakes: Strategy was never in short supply. Courage was",
+          "outlet": "More About Advertising",
+          "date": "",
+          "url": "https://www.moreaboutadvertising.com/omar-oakes-strategy-was-never-in-short-supply-courage-was/?utm_source=rss&utm_medium=rss&utm_campaign=omar-oakes-strategy-was-never-in-short-supply-courage-was",
+          "summary": "A new WFA report says strategic thinking is advertising’s biggest talent gap. That’s always been true, but now AI is […] The post Omar Oakes: Strategy was never in short supply. Courage was appeared f",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "Omar Oakes: Ad agency pitch theatre is not a sport, but a beauty contest",
+          "outlet": "More About Advertising",
+          "date": "",
+          "url": "https://www.moreaboutadvertising.com/omar-oakes-ad-agency-pitch-theatre-is-not-a-sport-but-a-beauty-contest-2/?utm_source=rss&utm_medium=rss&utm_campaign=omar-oakes-ad-agency-pitch-theatre-is-not-a-sport-but-a-beauty-contest-2",
+          "summary": "Ad agencies love to talk about pitching like it’s sport: winners, losers, league tables. Last week’s PepsiCo/Coca-Cola global media account […] The post Omar Oakes: Ad agency pitch theatre is not a sp",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "VW’s longevity play puts a new twist on ‘if only everything in life’ classic line",
+          "outlet": "More About Advertising",
+          "date": "",
+          "url": "https://www.moreaboutadvertising.com/vws-longevity-play-puts-a-new-twist-on-if-only-everything-in-life-classic-line/?utm_source=rss&utm_medium=rss&utm_campaign=vws-longevity-play-puts-a-new-twist-on-if-only-everything-in-life-classic-line",
+          "summary": "DDB Paris has delved into Volkswagen’s past to put a very modern twist on the old idea that your VW […] The post VW’s longevity play puts a new twist on ‘if only everything in life’ classic line appea",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "No More Wrestling Ad Campaign Features A Lot More Wrestling",
+          "outlet": "Adpulp",
+          "date": "",
+          "url": "https://www.adpulp.com/no-more-wrestling-ad-campaign-features-a-lot-more-wrestling/",
+          "summary": "Packaging improvements help create a better brand experiences, but these sort of upgrades rarely get the attention that a smart advertising campaign provides. Of course, Chupa Cups isn’t your everyday",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "Sevio Releases 2025 Programmatic Monetization Performance Report for Financial Audience Publishers",
+          "outlet": "Ad Tech Daily",
+          "date": "",
+          "url": "https://adtechdaily.com/2026/03/06/sevio-releases-2025-programmatic-monetization-performance-report-for-financial-audience-publishers/",
+          "summary": "Sevio, a programmatic advertising infrastructure provider for financial audiences and blockchain publishers, has officially released its State of Financial Publishers (2025): Programmatic Monetization",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "Perion Partners with KT Corporation and NHN AD to Drive New Advertising Revenue in Korea’s High-Growth Programmatic Market",
+          "outlet": "Ad Tech Daily",
+          "date": "",
+          "url": "https://adtechdaily.com/2025/08/26/perion-partners-with-kt-corporation-and-nhn-ad-to-drive-new-advertising-revenue-in-koreas-high-growth-programmatic-market/",
+          "summary": "KT Taps Perion to Attract Global Advertisers; NHN AD Expands Access to Korean Premium Media NEW YORK & TEL AVIV, Israel — Perion Network Ltd. (NASDAQ & TASE: PERI), a leader in advanced technology sol",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "A Real Nigerian Prince Pitches New Vaseline Authenticator",
+          "outlet": "Adpulp",
+          "date": "",
+          "url": "https://www.adpulp.com/a-real-nigerian-prince-pitches-new-vaseline-authenticator/",
+          "summary": "With so much signal jamming, disinformation, spam, and outright fakery flooding the market today, it’s increasingly hard to tell fiction from fact. Here’s something that is painfully real: the global ",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "Wildlife Photographer Takes Jeep Cherokee Hybrid Deep In the Woods",
+          "outlet": "Adpulp",
+          "date": "",
+          "url": "https://www.adpulp.com/wildlife-photographer-takes-jeep-cherokee-hybrid-deep-in-the-woods/",
+          "summary": "Jeep is launching a wildlife print campaign for the all-new 2026 Jeep Cherokee Hybrid shot entirely in nature, where the vehicle’s hybrid technology helped make the intimate images possible. Created b",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "Better Healthcare Delivered—In SE Alaska It’s All in Black and White",
+          "outlet": "Adpulp",
+          "date": "",
+          "url": "https://www.adpulp.com/better-healthcare-delivered-in-se-alaska-its-all-in-black-and-white/",
+          "summary": "Southeast Alaska Regional Health Consortium is a non-profit medical, dental, vision and mental health organization serving the residents of Southeast Alaska. In this new healthcare campaign from R&R p",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "Ally Turns Worried Worker Into Successful Shopper",
+          "outlet": "Adpulp",
+          "date": "",
+          "url": "https://www.adpulp.com/ally-turns-worried-worker-into-successful-shopper/",
+          "summary": "I’m intrigued by how members of Gen Z see their future, socially, economically, and politically, and how this new campaign from Ally (and their agency, Anomaly LA) portrays their thinking and concerns",
+          "relevance_score": 0.85
+        }
+      ],
+      "entities": {
+        "brands": [],
+        "agencies": [
+          "Anomaly"
+        ],
         "technologies": [
+          "omnichannel",
+          "AI"
+        ],
+        "companies": [],
+        "people": [],
+        "locations": [],
+        "products": [],
+        "metrics": [],
+        "cultural_themes": [
+          "mental health"
+        ],
+        "storytelling_themes": [],
+        "housing_terms": []
+      },
+      "related_buzzwords": [
+        "new",
+        "ad",
+        "campaign",
+        "programmatic",
+        "post"
+      ]
+    },
+    {
+      "cluster_id": "signal_002",
+      "cluster_name": "AI & LOS - Ai Ai",
+      "description": "Coverage of AI, LOS.",
+      "frequency": 15,
+      "momentum": "stable",
+      "confidence": "high",
+      "story_count": 15,
+      "first_seen": null,
+      "peak_date": null,
+      "outlets": [
+        "Fast Company",
+        "CIO Dive - Latest News",
+        "Banking Dive - Latest News",
+        "VideoWeek",
+        "Ad Tech Daily",
+        "AdExchanger"
+      ],
+      "stories": [
+        {
+          "title": "AWS tackles agentic AI costs with tokenomics framework",
+          "outlet": "CIO Dive - Latest News",
+          "date": "",
+          "url": "https://www.ciodive.com/news/aws-tackles-agentic-ai-costs-tokenomics-framework/877015/",
+          "summary": "The Agent Tokenomics Framework seeks to provide more control over sprawling AI budgets through optimization, governance and visibility.",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "IBM, AWS team up to offer quantum risk prep, agentic AI support",
+          "outlet": "CIO Dive - Latest News",
+          "date": "",
+          "url": "https://www.ciodive.com/news/ibm-aws-offer-quantum-risk-prep-agentic-ai-support/876886/",
+          "summary": "The IBM AWS Transformation Group combines expert teams to help deploy AI and spot post-quantum vulnerabilities, the latest in a wave of vendor-led FDE offerings.",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "Agentic AI calls for new operating models: Forrester",
+          "outlet": "CIO Dive - Latest News",
+          "date": "",
+          "url": "https://www.ciodive.com/news/agentic-AI-needs-new-operating-frameworks/876757/",
+          "summary": "CIOs need to continuously evolve their AI controls and accountability frameworks in response to the expanding capabilities of the technology.",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "How Citi, Ally and Charles Schwab gain value from AI investments",
+          "outlet": "CIO Dive - Latest News",
+          "date": "",
+          "url": "https://www.ciodive.com/news/citi-ally-charles-schwab-AI-value/877028/",
+          "summary": "Chasing only “game-changing” AI projects, focusing on trust and improving visibility are key strategic priorities, executives said Wednesday.",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "How CIOs can gain visibility into AI ROI",
+          "outlet": "CIO Dive - Latest News",
+          "date": "",
+          "url": "https://www.ciodive.com/news/cio-visibility-ai-roi/876878/",
+          "summary": "Tying AI to business outcomes and KPIs and knowing when to retire a project makes the value proposition of the technology clearer, Disney’s Nicole Brown said.",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "Companies see industry-specific AI as a 2027 must-have",
+          "outlet": "CIO Dive - Latest News",
+          "date": "",
+          "url": "https://www.ciodive.com/news/industry-specific-AI-seeking-ROI/876613/",
+          "summary": "Tech leaders say AI offerings that fit their industry’s regulatory needs, workflows and logic are a must going into next year, a Dataiku report found.",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "AI Startup Bigged Thinks Brands Need Better Creative On Meta",
+          "outlet": "AdExchanger",
+          "date": "",
+          "url": "https://www.adexchanger.com/ai/ai-startup-bigged-thinks-brands-need-better-creative-on-meta/",
+          "summary": "Based on brand context and historical performance, Bigged predicts how a video ad will perform on Meta before it runs. The post AI Startup Bigged Thinks Brands Need Better Creative On Meta appeared fi",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "AdGreetz and DAIVID Partnership Brings AI-Generated, AI-Optimized Ad Campaigns to SMBs Worldwide",
+          "outlet": "Ad Tech Daily",
+          "date": "",
+          "url": "https://adtechdaily.com/2025/09/29/adgreetz-and-daivid-partnership-brings-ai-generated-ai-optimized-ad-campaigns-to-smbs-worldwide/",
+          "summary": "Global deal sees small and medium-sized businesses gain access to personalized GenAI ads and tools to test their effectiveness before launch LONDON, UK; LOS ANGELES, CALIFORNIA – Small and medium-size",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "Censuswide Research Finds UK CMOs in Balancing Act with Consumers on Use of AI and Brand Activism",
+          "outlet": "Ad Tech Daily",
+          "date": "",
+          "url": "https://adtechdaily.com/2025/09/29/censuswide-research-finds-uk-cmos-in-balancing-act-with-consumers-on-use-of-ai-and-brand-activism/",
+          "summary": "       89% of CMOs are using Generative AI and 78% are leveraging traditional AI. However, consumer comfort with GenAI use is low.       A polarised landscape: 50% of UK consumers want or expect bra",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "Starling Aims To Be “The CTV SSP No One Asked For, But Everyone Wants”",
+          "outlet": "VideoWeek",
+          "date": "",
+          "url": "https://videoweek.com/2026/12/04/starling-wants-to-be-the-ctv-ssp-no-one-asked-for-but-everyone-wants/",
+          "summary": "Since the start of the decade, most major supply-side platforms (SSPs) have been shouting about their connected TV offerings — a trend which has only accelerated thanks to AI-induced falls in open web",
+          "relevance_score": 0.85
+        }
+      ],
+      "entities": {
+        "brands": [],
+        "agencies": [],
+        "technologies": [
+          "AI",
+          "LOS"
+        ],
+        "companies": [],
+        "people": [],
+        "locations": [],
+        "products": [],
+        "metrics": [
+          "ROI"
+        ],
+        "cultural_themes": [],
+        "storytelling_themes": [],
+        "housing_terms": []
+      },
+      "related_buzzwords": [
+        "ai",
+        "ai ai",
+        "need",
+        "agentic ai",
+        "visibility"
+      ]
+    },
+    {
+      "cluster_id": "signal_003",
+      "cluster_name": "artificial intelligence & AI - Chief",
+      "description": "Coverage of artificial intelligence, AI.",
+      "frequency": 11,
+      "momentum": "stable",
+      "confidence": "high",
+      "story_count": 11,
+      "first_seen": null,
+      "peak_date": null,
+      "outlets": [
+        "Fast Company",
+        "Adpulp",
+        "Banking Dive - Latest News",
+        "Adweek Feed",
+        "Ad Tech Daily"
+      ],
+      "stories": [
+        {
+          "title": "OpenAI Hires Uber Vet Georgie Jeffreys as CMO",
+          "outlet": "Adweek Feed",
+          "date": "",
+          "url": "https://www.adweek.com/brand-marketing/openai-hires-uber-georgie-jeffreys-cmo/",
+          "summary": "Jeffreys will report to Jill Hazelbaker, another longtime Uber executive who joined OpenAI as chief corporate affairs officer this fall.",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "Nvidia is hiring a chief compliance officer. Is it too little, too late?",
+          "outlet": "Fast Company",
+          "date": "",
+          "url": "https://www.fastcompany.com/91655669/nvidia-is-hiring-a-chief-compliance-officer-is-it-too-little-too-late",
+          "summary": "Nvidia is hiring a Chief Compliance Officer for the first time ever, Bloomberg reported this week. The move comes on the heels of CEO Jensen Huang’s highly publicized affair and subsequent questioning",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "Texas (and Nation) In Midst of A Massive Data Center Boom",
+          "outlet": "Adpulp",
+          "date": "",
+          "url": "https://www.adpulp.com/texas-and-nation-in-midst-of-a-massive-data-center-boom/",
+          "summary": "A new Gallup survey shows 70% of Americans oppose constructing data centers for artificial intelligence in their local area, including 48% who strongly oppose them. That’s a significant jump from the ",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "Silicon Valley leaders have a massive PR problem",
+          "outlet": "Fast Company",
+          "date": "",
+          "url": "https://www.fastcompany.com/91656279/silicon-valley-leaders-have-a-massive-pr-problem",
+          "summary": "Silicon Valley has spent considerable time and energy trying to convince investors that artificial intelligence will fundamentally transform the global economy. It has been less successful at convinci",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "5 Questions For&#8230;Fox News&#8217; Lucas Tomlinson, Who Witnessed Fort Hood Shooter Execution",
+          "outlet": "Adweek Feed",
+          "date": "",
+          "url": "https://www.adweek.com/tvnewser/5-questions-forfox-news-lucas-tomlinson-who-witnessed-fort-hood-shooter-execution/",
+          "summary": "Tomlinson was given disposable earplugs but refused so he wouldn't miss a sound.",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "Best Buy Ads&#8217; Chief Lisa Valentino Is Leaving, 2 Years Into Joining",
+          "outlet": "Adweek Feed",
+          "date": "",
+          "url": "https://www.adweek.com/commerce/best-buy-ads-chief-lisa-valentino-is-leaving-2-years-into-joining/",
+          "summary": "The retailer has aggressively pushed for TV dollars under her leadership.",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "6sense Expands Executive Team to Scale Innovation and Advance Leadership in AI-Powered Revenue Marketing",
+          "outlet": "Ad Tech Daily",
+          "date": "",
+          "url": "https://adtechdaily.com/2025/08/27/6sense-expands-executive-team-to-scale-innovation-and-advance-leadership-in-ai-powered-revenue-marketing/",
+          "summary": "SAN FRANCISCO — 6sense®, the first AI-powered revenue marketing platform, today announced three strategic executive appointments: Tim O’Neil as Chief Sales Officer, Amir Ravandoust as Chief Operating ",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "Here Are the Cable News Ratings for November 2026",
+          "outlet": "Adweek Feed",
+          "date": "",
+          "url": "https://www.adweek.com/tvnewser/here-are-the-cable-news-ratings-for-november-2026/",
+          "summary": "CNN finished November in first place in primetime in the prized Adults 25-54 demo.",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "BofA’s Moynihan: ‘We’re doing what we said we’d do’",
+          "outlet": "Banking Dive - Latest News",
+          "date": "",
+          "url": "https://www.bankingdive.com/news/bofa-moynihan-growth-targets-ceo-succession/876929/",
+          "summary": "The longtime CEO, speaking Wednesday at a Goldman conference, didn’t address a recent report of investor dissatisfaction but said his eventual successor must possess the ability to juggle all that com",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "Why Nvidia slashing Jensen Huang’s salary to $1 is largely meaningless",
+          "outlet": "Fast Company",
+          "date": "",
+          "url": "https://www.fastcompany.com/91656285/why-nvidia-slashing-jensen-huangs-salary-to-1-is-largely-meaningless",
+          "summary": "For most people, having your yearly salary reduced to $1 would be a pretty severe punishment. But for one of the richest people in the world, it’s little more than a public relations gesture. On Wedne",
+          "relevance_score": 0.85
+        }
+      ],
+      "entities": {
+        "brands": [],
+        "agencies": [],
+        "technologies": [
+          "artificial intelligence",
           "AI"
         ],
         "companies": [],
@@ -787,16 +663,136 @@
         "housing_terms": []
       },
       "related_buzzwords": [
-        "media",
-        "ad",
-        "tech",
-        "agency",
-        "commerce"
+        "chief",
+        "news",
+        "officer",
+        "8217",
+        "nvidia"
+      ]
+    },
+    {
+      "cluster_id": "signal_000",
+      "cluster_name": "Insights & dashboard - Google",
+      "description": "Stories featuring IKEA focusing on Insights, dashboard, insights.",
+      "frequency": 9,
+      "momentum": "stable",
+      "confidence": "medium",
+      "story_count": 9,
+      "first_seen": null,
+      "peak_date": null,
+      "outlets": [
+        "Marketing Dive - Latest News",
+        "CIO Dive - Latest News",
+        "VideoWeek",
+        "Adweek Feed",
+        "Ad Tech Daily",
+        "AdExchanger"
+      ],
+      "stories": [
+        {
+          "title": "Sociable: YouTube launches platform insights dashboard",
+          "outlet": "Marketing Dive - Latest News",
+          "date": "",
+          "url": "https://www.marketingdive.com/news/youtube-launches-platform-insights-dashboard/876990/",
+          "summary": "The updated tool is an expansion of Google’s Insights Finder and enables brands to get platform-specific information on trends and discussion topics.",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "Overwolf Expands European Presence with Former Activision Blizzard Executive to Accelerate Brand Partnership Growth",
+          "outlet": "Ad Tech Daily",
+          "date": "",
+          "url": "https://adtechdaily.com/2025/08/28/overwolf-expands-european-presence-with-former-activision-blizzard-executive-to-accelerate-brand-partnership-growth/",
+          "summary": "Business has grown by 385% since entering the EU market one year ago Overwolf Ads, a world-leading platform empowering brands and advertisers to reach over 100 million monthly gamers, today announced ",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "Readpeak Turbo Charges Leadership Team with Top Talent from Pinterest, Hearst, and The Trade Desk as It Accelerates European Expansion",
+          "outlet": "Ad Tech Daily",
+          "date": "",
+          "url": "https://adtechdaily.com/2025/10/17/readpeak-turbo-charges-leadership-team-with-top-talent-from-pinterest-hearst-and-the-trade-desk-as-it-accelerates-european-expansion/",
+          "summary": "Native adtech scale-up makes a trio of senior appointments across the UK and France Readpeak, the leading programmatic native advertising platform, trusted by brands including IKEA, BMW, and Bosch, ha",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "Shoppers Can Now Buy Directly Within YouTube Ads",
+          "outlet": "Adweek Feed",
+          "date": "",
+          "url": "https://www.adweek.com/commerce/shoppers-can-now-buy-directly-within-youtube-ads/",
+          "summary": "Google is adding UCP-powered checkout to YouTube Ads.",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "Week in Charts: Google’s Dan Taylor Responds to YouTube Rumours, Linear TV Inflation Soars in UK and Germany, and Magazines See Major Ad Losses",
+          "outlet": "VideoWeek",
+          "date": "",
+          "url": "https://videoweek.com/2026/12/08/week-in-charts-googles-dan-taylor-responds-to-youtube-rumours-linear-tv-inflation-soars-in-uk-and-germany-and-magazines-see-major-ad-losses/",
+          "summary": "In this week's Week in Charts, Google's Dan Taylor responds to YouTube rumours, linear TV inflation soars in the UK and Germany, and magazines see major ad losses. To have Week in Charts delivered to ",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "7 Branded Entertainment Projects Worth Watching From 2026",
+          "outlet": "Adweek Feed",
+          "date": "",
+          "url": "https://www.adweek.com/creativity/7-branded-entertainment-projects-worth-watching-from-2026/",
+          "summary": "From microdramas to Netflix integrations, these are the projects that showed how far brands are pushing into entertainment.",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "Google Wants To Reinvent The Search Ad Wheel; Amazon Is Losing The AI Shopping Race",
+          "outlet": "AdExchanger",
+          "date": "",
+          "url": "https://www.adexchanger.com/daily-news-roundup/wednesday-09122026/",
+          "summary": "Something New Under The Sun Bad news for advertisers with Privacy Sandbox PTSD: Google is experimenting with changes to its ad platform again. This time, it’s “reinventing the advertising experience” ",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "The best campaigns of 2026 show how brands are listening to consumers",
+          "outlet": "Marketing Dive - Latest News",
+          "date": "",
+          "url": "https://www.marketingdive.com/news/the-best-campaigns-of-2026-show-how-brands-are-listening-to-consumers/876346/",
+          "summary": "Superlative work from brands including Burger King, Coach and Coke showed marketers building for the long term rather than chasing quick hits of attention.",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "What CIOs should consider about outcome-based billing",
+          "outlet": "CIO Dive - Latest News",
+          "date": "",
+          "url": "https://www.ciodive.com/news/outcome-based-billing-principal-financial/876599/",
+          "summary": "Software providers are making the case that charging for specific metrics can more clearly convey value, but leaders need transparency in the process.",
+          "relevance_score": 0.85
+        }
+      ],
+      "entities": {
+        "brands": [
+          "IKEA"
+        ],
+        "agencies": [],
+        "technologies": [
+          "Insights",
+          "dashboard",
+          "insights",
+          "AI"
+        ],
+        "companies": [],
+        "people": [],
+        "locations": [],
+        "products": [],
+        "metrics": [],
+        "cultural_themes": [],
+        "storytelling_themes": [],
+        "housing_terms": []
+      },
+      "related_buzzwords": [
+        "google",
+        "youtube",
+        "platform",
+        "brands",
+        "week"
       ]
     },
     {
       "cluster_id": "signal_004",
-      "cluster_name": "News Cable News Cable",
+      "cluster_name": "Sports World Fed",
       "description": "Cluster of related stories.",
       "frequency": 5,
       "momentum": "stable",
@@ -806,47 +802,50 @@
       "peak_date": null,
       "outlets": [
         "Fast Company",
-        "Adweek Feed"
+        "Adpulp",
+        "Marketing Dive - Latest News",
+        "Banking Dive - Latest News",
+        "AdExchanger"
       ],
       "stories": [
         {
-          "title": "Here Are the Cable News Ratings for November 2026",
-          "outlet": "Adweek Feed",
-          "date": "",
-          "url": "https://www.adweek.com/tvnewser/here-are-the-cable-news-ratings-for-november-2026/",
-          "summary": "CNN finished November in first place in primetime in the prized Adults 25-54 demo.",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "Wednesday, Dec. 2 Daily Cable News Ratings: Gutfeld! Wins Primetime Demo",
-          "outlet": "Adweek Feed",
-          "date": "",
-          "url": "https://www.adweek.com/tvnewser/wednesday-dec-2-2026-daily-cable-news-ratings/",
-          "summary": "The Five continues to be the most-watched program in cable news.",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "Week of Nov 23 Cable News Ratings: Thanksgiving Holiday Lowers Viewership",
-          "outlet": "Adweek Feed",
-          "date": "",
-          "url": "https://www.adweek.com/tvnewser/week-of-nov-23-2026-cable-news-ratings/",
-          "summary": "Fox News remained on top across the board during this slow news period.",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "Read All of ADWEEK&#8217;s OpenAI Coverage from 2026",
-          "outlet": "Adweek Feed",
-          "date": "",
-          "url": "https://www.adweek.com/media/read-all-of-adweeks-openai-coverage-from-2026/",
-          "summary": "ADWEEK's 2026 coverage of OpenAI's ad push, from the first pilot to Madison Avenue deals, executive hires and an IPO filing.",
-          "relevance_score": 0.85
-        },
-        {
-          "title": "Is there still a place for women in computer science?",
+          "title": "Pro sports rack in billions from lucrative betting deals as player scandals escalate",
           "outlet": "Fast Company",
           "date": "",
-          "url": "https://www.fastcompany.com/91654537/is-there-still-a-place-for-women-in-computer-science",
-          "summary": "For many years, learning to code was framed as a key to unlocking social mobility. Organizations like Girls Who Code were founded with the mission of not only teaching young women to code, but also en",
+          "url": "https://www.fastcompany.com/91656207/pro-sports-gambling",
+          "summary": "Some of America’s largest sports gambling scandals in the past decade peaked in federal courtrooms this week as professional leagues that ban athletes from wagering keep cashing in on multibillion-dol",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "How Monique Priestley Won An Unlikely Vermont State Senate Race As A Privacy Lawmaker",
+          "outlet": "AdExchanger",
+          "date": "",
+          "url": "https://www.adexchanger.com/privacy/how-monique-priestley-won-an-unlikely-vermont-state-senate-race-as-a-privacy-lawmaker/",
+          "summary": "The LinkedIn ad tech scene may be the butt of many a joke. But it has proven real-world attribution. At least for Monique Priestley, a legislator in the Vermont statehouse for the past four years who,",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "The Farmer’s Dog doubles down on sports marketing with WNBA’s A’ja Wilson",
+          "outlet": "Marketing Dive - Latest News",
+          "date": "",
+          "url": "https://www.marketingdive.com/news/the-farmers-dog-doubles-down-on-sports-marketing-with-wnbas-aja-wilson/876766/",
+          "summary": "The Las Vegas Aces superstar appeared on the brand’s content series “Dog Person Bingo” to promote the partnership.",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "Popular Brazilian Lager Is Preparing World Cup Fans for Victory",
+          "outlet": "Adpulp",
+          "date": "",
+          "url": "https://www.adpulp.com/popular-brazilian-lager-is-preparing-world-cup-fans-for-victory/",
+          "summary": "The world’s favorite game and most prestigious championship is coming to North America this summer. The FIFA World Cup will feature 48 teams, 104 matches, and 16 cities, with the final held at MetLife",
+          "relevance_score": 0.85
+        },
+        {
+          "title": "Fed finalizes Basel, G-SIB surcharge rules",
+          "outlet": "Banking Dive - Latest News",
+          "date": "",
+          "url": "https://www.bankingdive.com/news/fed-basel-gsib-surcharge-capital-requirements-bowman-barr-cook-jefferson-bank/876984/",
+          "summary": "The nation’s largest banks would see a 4.1% reduction in capital requirements from the measures, which saw dissent from three Fed governors.",
           "relevance_score": 0.85
         }
       ],
@@ -864,11 +863,11 @@
         "housing_terms": []
       },
       "related_buzzwords": [
-        "news",
-        "cable news",
-        "cable",
-        "news ratings",
-        "ratings"
+        "sports",
+        "world",
+        "fed",
+        "largest",
+        "america"
       ]
     }
   ],
@@ -877,18 +876,35 @@
     "building": [],
     "lasting": [
       {
-        "name": "AI & LOS - Business",
+        "name": "AI & Collins - Media",
         "duration_weeks": 12,
         "stability_score": 0.85,
-        "mention_count": 27,
+        "mention_count": 21,
         "key_players": [
-          "TD Bank",
+          "article",
+          "Experian"
+        ]
+      },
+      {
+        "name": "U.S. Bank & Truist - Year",
+        "duration_weeks": 12,
+        "stability_score": 0.85,
+        "mention_count": 16,
+        "key_players": [
+          "U.S. Bank",
           "Truist",
           "HSBC"
         ]
       },
       {
-        "name": "artificial intelligence & AI - Tv",
+        "name": "omnichannel & AI - New",
+        "duration_weeks": 12,
+        "stability_score": 0.85,
+        "mention_count": 16,
+        "key_players": []
+      },
+      {
+        "name": "AI & LOS - Ai Ai",
         "duration_weeks": 12,
         "stability_score": 0.85,
         "mention_count": 15,
@@ -901,16 +917,33 @@
     "threats": [],
     "strategic_shifts": [
       {
-        "shift": "AI & LOS - Business",
+        "shift": "AI & Collins - Media",
         "drivers": [
-          "AI",
-          "LOS"
+          "AI"
         ],
         "timeline": "12-18 months",
         "adoption_stage": "early majority"
       },
       {
-        "shift": "artificial intelligence & AI - Tv",
+        "shift": "omnichannel & AI - New",
+        "drivers": [
+          "omnichannel",
+          "AI"
+        ],
+        "timeline": "12-18 months",
+        "adoption_stage": "early adopters"
+      },
+      {
+        "shift": "AI & LOS - Ai Ai",
+        "drivers": [
+          "AI",
+          "LOS"
+        ],
+        "timeline": "12-18 months",
+        "adoption_stage": "early adopters"
+      },
+      {
+        "shift": "artificial intelligence & AI - Chief",
         "drivers": [
           "artificial intelligence",
           "AI"
@@ -919,25 +952,11 @@
         "adoption_stage": "early adopters"
       },
       {
-        "shift": "AI & U.S. Bank - Bank",
+        "shift": "Insights & dashboard - Google",
         "drivers": [
-          "AI"
-        ],
-        "timeline": "12-18 months",
-        "adoption_stage": "early adopters"
-      },
-      {
-        "shift": "IKEA & Experian - Year",
-        "drivers": [
-          "AI"
-        ],
-        "timeline": "12-18 months",
-        "adoption_stage": "early adopters"
-      },
-      {
-        "shift": "article & AI - Media",
-        "drivers": [
-          "AI"
+          "Insights",
+          "dashboard",
+          "insights"
         ],
         "timeline": "12-18 months",
         "adoption_stage": "early adopters"
@@ -947,19 +966,19 @@
   "risks": {
     "technological": [
       {
-        "risk": "AI implementation challenges in AI & LOS - Business",
+        "risk": "AI implementation challenges in AI & Collins - Media",
         "probability": "medium",
         "impact": "high",
         "mitigation": "Human oversight and quality control processes"
       },
       {
-        "risk": "AI implementation challenges in artificial intelligence & AI - Tv",
+        "risk": "AI implementation challenges in omnichannel & AI - New",
         "probability": "medium",
         "impact": "high",
         "mitigation": "Human oversight and quality control processes"
       },
       {
-        "risk": "AI implementation challenges in AI & U.S. Bank - Bank",
+        "risk": "AI implementation challenges in AI & LOS - Ai Ai",
         "probability": "medium",
         "impact": "high",
         "mitigation": "Human oversight and quality control processes"
@@ -971,26 +990,26 @@
   },
   "north_star_questions": [
     {
-      "question": "How will AI & LOS - Business reshape competitive dynamics in the industry?",
+      "question": "How will AI & Collins - Media reshape competitive dynamics in the industry?",
       "category": "Industry Structure",
       "signals": [
-        "signal_002"
+        "signal_001"
       ],
       "urgency": "medium"
     },
     {
-      "question": "What are the long-term implications of AI & LOS - Business for market structure?",
+      "question": "What are the long-term implications of AI & Collins - Media for market structure?",
       "category": "Market Dynamics",
       "signals": [
-        "signal_002"
+        "signal_001"
       ],
       "urgency": "medium"
     },
     {
-      "question": "How do consumers perceive brand authenticity when ai & los - business?",
+      "question": "How do consumers perceive brand authenticity when ai & collins - media?",
       "category": "Cultural Impact",
       "signals": [
-        "signal_002"
+        "signal_001"
       ],
       "urgency": "medium"
     }
@@ -998,7 +1017,7 @@
   "raw_data_summary": {
     "total_articles": 93,
     "articles_with_full_content": 0,
-    "unique_entities_extracted": 14,
+    "unique_entities_extracted": 21,
     "clusters_identified": 7,
     "outliers": 0
   }

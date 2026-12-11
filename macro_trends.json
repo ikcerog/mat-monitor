@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-09T22:46:52.729455",
+    "generated_at": "2026-12-11T00:45:16.430609",
     "synthesis_period": "Recent period",
     "data_points": {
       "total_stories": 93,
@@ -10,49 +10,53 @@
   },
   "narrative_threads": [
     {
-      "thread_id": "thread_01",
-      "narrative": "Technology adoption wave: ai & los - business",
+      "thread_id": "thread_02",
+      "narrative": "Technology adoption wave: omnichannel & ai - new",
       "theme": "Technology & Innovation",
       "supporting_signals": [
+        "signal_006",
         "signal_002",
-        "signal_001"
+        "signal_003",
+        "signal_000"
+      ],
+      "story_count": 51,
+      "momentum": "mixed",
+      "key_players": {
+        "brands": [
+          "IKEA"
+        ],
+        "technologies": [
+          "AI",
+          "omnichannel",
+          "LOS",
+          "artificial intelligence",
+          "Insights"
+        ],
+        "themes": [
+          "mental health"
+        ]
+      },
+      "time_depth": "developing",
+      "outlook": "evolving"
+    },
+    {
+      "thread_id": "thread_01",
+      "narrative": "Industry movement: ai & collins - media",
+      "theme": "Industry Dynamics",
+      "supporting_signals": [
+        "signal_001",
+        "signal_005",
+        "signal_004"
       ],
       "story_count": 42,
       "momentum": "mixed",
       "key_players": {
         "brands": [
-          "TD Bank",
+          "article",
+          "Experian",
+          "U.S. Bank",
           "Truist",
           "HSBC"
-        ],
-        "technologies": [
-          "AI",
-          "LOS",
-          "artificial intelligence"
-        ],
-        "themes": []
-      },
-      "time_depth": "sustained",
-      "outlook": "evolving"
-    },
-    {
-      "thread_id": "thread_02",
-      "narrative": "Industry movement: ai & u.s. bank - bank",
-      "theme": "Industry Dynamics",
-      "supporting_signals": [
-        "signal_000",
-        "signal_006",
-        "signal_005",
-        "signal_004"
-      ],
-      "story_count": 40,
-      "momentum": "mixed",
-      "key_players": {
-        "brands": [
-          "U.S. Bank",
-          "IKEA",
-          "Experian",
-          "article"
         ],
         "technologies": [
           "AI"
@@ -72,8 +76,15 @@
     },
     "housing_market_dynamics": {
       "description": "Consumer housing market trends and shifts",
-      "signals": [],
-      "story_count": 0,
+      "signals": [
+        {
+          "id": "signal_001",
+          "name": "AI & Collins - Media",
+          "story_count": 21,
+          "momentum": "stable"
+        }
+      ],
+      "story_count": 21,
       "key_themes": []
     },
     "customer_experience": {
@@ -86,13 +97,13 @@
       "description": "Enterprise culture and employee experience",
       "signals": [
         {
-          "id": "signal_003",
-          "name": "Collins & Anomaly - Campaign",
-          "story_count": 11,
+          "id": "signal_006",
+          "name": "omnichannel & AI - New",
+          "story_count": 16,
           "momentum": "stable"
         }
       ],
-      "story_count": 11,
+      "story_count": 16,
       "key_themes": [
         "mental health"
       ]
@@ -101,44 +112,46 @@
       "description": "Broader industry changes and disruption",
       "signals": [
         {
-          "id": "signal_002",
-          "name": "AI & LOS - Business",
-          "story_count": 27,
-          "momentum": "stable"
-        },
-        {
-          "id": "signal_001",
-          "name": "artificial intelligence & AI - Tv",
-          "story_count": 15,
-          "momentum": "stable"
-        },
-        {
-          "id": "signal_000",
-          "name": "AI & U.S. Bank - Bank",
-          "story_count": 13,
+          "id": "signal_005",
+          "name": "U.S. Bank & Truist - Year",
+          "story_count": 16,
           "momentum": "stable"
         },
         {
           "id": "signal_006",
-          "name": "IKEA & Experian - Year",
-          "story_count": 12,
+          "name": "omnichannel & AI - New",
+          "story_count": 16,
           "momentum": "stable"
         },
         {
-          "id": "signal_005",
-          "name": "article & AI - Media",
-          "story_count": 10,
+          "id": "signal_002",
+          "name": "AI & LOS - Ai Ai",
+          "story_count": 15,
+          "momentum": "stable"
+        },
+        {
+          "id": "signal_003",
+          "name": "artificial intelligence & AI - Chief",
+          "story_count": 11,
+          "momentum": "stable"
+        },
+        {
+          "id": "signal_000",
+          "name": "Insights & dashboard - Google",
+          "story_count": 9,
           "momentum": "stable"
         },
         {
           "id": "signal_004",
-          "name": "News Cable News Cable",
+          "name": "Sports World Fed",
           "story_count": 5,
           "momentum": "stable"
         }
       ],
-      "story_count": 82,
-      "key_themes": []
+      "story_count": 72,
+      "key_themes": [
+        "mental health"
+      ]
     }
   },
   "momentum_analysis": {
@@ -154,10 +167,6 @@
   "entity_landscape": {
     "dominant_brands": [
       {
-        "name": "U.S. Bank",
-        "mentions": 2
-      },
-      {
         "name": "article",
         "mentions": 1
       },
@@ -170,7 +179,7 @@
         "mentions": 1
       },
       {
-        "name": "TD Bank",
+        "name": "U.S. Bank",
         "mentions": 1
       },
       {
@@ -185,10 +194,26 @@
     "key_technologies": [
       {
         "name": "AI",
-        "mentions": 25
+        "mentions": 21
       },
       {
         "name": "artificial intelligence",
+        "mentions": 2
+      },
+      {
+        "name": "Insights",
+        "mentions": 1
+      },
+      {
+        "name": "dashboard",
+        "mentions": 1
+      },
+      {
+        "name": "insights",
+        "mentions": 1
+      },
+      {
+        "name": "omnichannel",
         "mentions": 1
       },
       {
@@ -214,20 +239,22 @@
       "key_insight": "Limited coverage in this period"
     },
     "housing_market": {
-      "signal_count": 0,
-      "story_count": 0,
-      "top_signals": [],
-      "momentum": "stable",
-      "key_insight": "Limited coverage in this period"
+      "signal_count": 1,
+      "story_count": 21,
+      "top_signals": [
+        "AI & Collins - Media"
+      ],
+      "momentum": "mixed",
+      "key_insight": "Market narrative centered on ai & collins - media"
     },
     "enterprise_culture": {
       "signal_count": 1,
-      "story_count": 11,
+      "story_count": 16,
       "top_signals": [
-        "Collins & Anomaly - Campaign"
+        "omnichannel & AI - New"
       ],
       "momentum": "mixed",
-      "key_insight": "Cultural emphasis on collins & anomaly - campaign"
+      "key_insight": "Cultural emphasis on omnichannel & ai - new"
     },
     "brand_storytelling": {
       "signal_count": 0,
@@ -237,18 +264,32 @@
       "key_insight": "Limited coverage in this period"
     }
   },
-  "emerging_patterns": [],
+  "emerging_patterns": [
+    {
+      "pattern_type": "technology_wave",
+      "description": "Technology adoption theme across multiple signals",
+      "technologies": [
+        "AI",
+        "omnichannel",
+        "LOS",
+        "artificial intelligence",
+        "Insights"
+      ],
+      "signal_count": 4,
+      "significance": "high"
+    }
+  ],
   "strategic_narrative": {
-    "headline": "Focus on AI & LOS - Business",
-    "executive_summary": "Analysis of 93 stories across 7 thematic areas. mixed momentum across the landscape. Primary attention on ai & los - business.",
+    "headline": "Focus on AI & Collins - Media",
+    "executive_summary": "Analysis of 93 stories across 7 thematic areas. mixed momentum across the landscape. Primary attention on ai & collins - media.",
     "key_shifts": [],
     "dominant_themes": [
       "mental health"
     ],
     "attention_areas": [
-      "AI & LOS - Business",
-      "artificial intelligence & AI - Tv",
-      "AI & U.S. Bank - Bank"
+      "AI & Collins - Media",
+      "U.S. Bank & Truist - Year",
+      "omnichannel & AI - New"
     ],
     "strategic_questions": [
       "What's driving technology adoption patterns?",
