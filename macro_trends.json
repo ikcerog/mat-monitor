@@ -1,52 +1,52 @@
 {
   "meta": {
-    "generated_at": "2026-12-12T00:51:51.897121",
+    "generated_at": "2026-12-12T23:24:46.030185",
     "synthesis_period": "Recent period",
     "data_points": {
-      "total_stories": 93,
-      "total_signals": 7,
+      "total_stories": 83,
+      "total_signals": 6,
       "time_span_days": 0
     }
   },
   "narrative_threads": [
     {
       "thread_id": "thread_01",
-      "narrative": "Technology adoption wave: ai & artificial intelligence - agentic",
+      "narrative": "Technology adoption wave: insights & dashboard - ad",
       "theme": "Technology & Innovation",
       "supporting_signals": [
-        "signal_005",
-        "signal_003"
+        "signal_000",
+        "signal_001"
       ],
-      "story_count": 48,
+      "story_count": 45,
       "momentum": "mixed",
       "key_players": {
         "brands": [
-          "article",
           "IKEA"
         ],
         "technologies": [
-          "AI",
           "artificial intelligence",
-          "LOS",
           "Insights",
-          "dashboard"
+          "dashboard",
+          "insights",
+          "AI"
         ],
-        "themes": []
+        "themes": [
+          "mental health"
+        ]
       },
       "time_depth": "sustained",
       "outlook": "evolving"
     },
     {
       "thread_id": "thread_02",
-      "narrative": "Industry movement: anomaly & experian - bank",
+      "narrative": "Industry movement: experian & ai - time",
       "theme": "Industry Dynamics",
       "supporting_signals": [
-        "signal_006",
-        "signal_000",
+        "signal_002",
         "signal_004",
-        "signal_002"
+        "signal_005"
       ],
-      "story_count": 32,
+      "story_count": 30,
       "momentum": "mixed",
       "key_players": {
         "brands": [
@@ -67,19 +67,26 @@
       "description": "Technology and innovation in mortgage lending",
       "signals": [
         {
-          "id": "signal_006",
-          "name": "Anomaly & Experian - Bank",
-          "story_count": 11,
+          "id": "signal_004",
+          "name": "Wells Fargo & AI - Bank",
+          "story_count": 9,
           "momentum": "stable"
         }
       ],
-      "story_count": 11,
+      "story_count": 9,
       "key_themes": []
     },
     "housing_market_dynamics": {
       "description": "Consumer housing market trends and shifts",
-      "signals": [],
-      "story_count": 0,
+      "signals": [
+        {
+          "id": "signal_003",
+          "name": "Market Recent Address",
+          "story_count": 8,
+          "momentum": "stable"
+        }
+      ],
+      "story_count": 8,
       "key_themes": []
     },
     "customer_experience": {
@@ -92,13 +99,13 @@
       "description": "Enterprise culture and employee experience",
       "signals": [
         {
-          "id": "signal_001",
-          "name": "Time Campaign Brand",
-          "story_count": 13,
+          "id": "signal_000",
+          "name": "Insights & dashboard - Ad",
+          "story_count": 24,
           "momentum": "stable"
         }
       ],
-      "story_count": 13,
+      "story_count": 24,
       "key_themes": [
         "mental health"
       ]
@@ -107,45 +114,41 @@
       "description": "Broader industry changes and disruption",
       "signals": [
         {
-          "id": "signal_005",
-          "name": "AI & artificial intelligence - Agentic",
-          "story_count": 25,
-          "momentum": "stable"
-        },
-        {
-          "id": "signal_003",
-          "name": "Insights & dashboard - Business",
-          "story_count": 23,
-          "momentum": "stable"
-        },
-        {
           "id": "signal_000",
-          "name": "Collins - News",
-          "story_count": 9,
+          "name": "Insights & dashboard - Ad",
+          "story_count": 24,
           "momentum": "stable"
         },
         {
-          "id": "signal_004",
-          "name": "Rules Says Recent",
-          "story_count": 7,
+          "id": "signal_001",
+          "name": "AI & LOS - Ai Ai",
+          "story_count": 21,
           "momentum": "stable"
         },
         {
           "id": "signal_002",
-          "name": "AI - Microsoft",
+          "name": "Experian & AI - Time",
+          "story_count": 16,
+          "momentum": "stable"
+        },
+        {
+          "id": "signal_005",
+          "name": "Collins - News",
           "story_count": 5,
           "momentum": "stable"
         }
       ],
-      "story_count": 69,
-      "key_themes": []
+      "story_count": 66,
+      "key_themes": [
+        "mental health"
+      ]
     }
   },
   "momentum_analysis": {
     "overall_sentiment": "cautious",
     "distribution": {
       "rising": 0,
-      "stable": 7,
+      "stable": 6,
       "declining": 0
     },
     "hot_topics": [],
@@ -153,10 +156,6 @@
   },
   "entity_landscape": {
     "dominant_brands": [
-      {
-        "name": "article",
-        "mentions": 1
-      },
       {
         "name": "IKEA",
         "mentions": 1
@@ -173,7 +172,7 @@
     "key_technologies": [
       {
         "name": "AI",
-        "mentions": 22
+        "mentions": 23
       },
       {
         "name": "artificial intelligence",
@@ -208,28 +207,30 @@
   "focus_area_insights": {
     "mortgage_lending": {
       "signal_count": 1,
-      "story_count": 11,
+      "story_count": 9,
       "top_signals": [
-        "Anomaly & Experian - Bank"
+        "Wells Fargo & AI - Bank"
       ],
       "momentum": "mixed",
-      "key_insight": "Primary focus on anomaly & experian - bank with mixed momentum"
+      "key_insight": "Primary focus on wells fargo & ai - bank with mixed momentum"
     },
     "housing_market": {
-      "signal_count": 0,
-      "story_count": 0,
-      "top_signals": [],
-      "momentum": "stable",
-      "key_insight": "Limited coverage in this period"
+      "signal_count": 1,
+      "story_count": 8,
+      "top_signals": [
+        "Market Recent Address"
+      ],
+      "momentum": "mixed",
+      "key_insight": "Market narrative centered on market recent address"
     },
     "enterprise_culture": {
       "signal_count": 1,
-      "story_count": 13,
+      "story_count": 24,
       "top_signals": [
-        "Time Campaign Brand"
+        "Insights & dashboard - Ad"
       ],
       "momentum": "mixed",
-      "key_insight": "Cultural emphasis on time campaign brand"
+      "key_insight": "Cultural emphasis on insights & dashboard - ad"
     },
     "brand_storytelling": {
       "signal_count": 0,
@@ -241,16 +242,16 @@
   },
   "emerging_patterns": [],
   "strategic_narrative": {
-    "headline": "Focus on AI & artificial intelligence - Agentic",
-    "executive_summary": "Analysis of 93 stories across 7 thematic areas. mixed momentum across the landscape. Primary attention on ai & artificial intelligence - agentic.",
+    "headline": "Focus on Insights & dashboard - Ad",
+    "executive_summary": "Analysis of 83 stories across 6 thematic areas. mixed momentum across the landscape. Primary attention on insights & dashboard - ad.",
     "key_shifts": [],
     "dominant_themes": [
       "mental health"
     ],
     "attention_areas": [
-      "AI & artificial intelligence - Agentic",
-      "Insights & dashboard - Business",
-      "Time Campaign Brand"
+      "Insights & dashboard - Ad",
+      "AI & LOS - Ai Ai",
+      "Experian & AI - Time"
     ],
     "strategic_questions": [
       "What's driving technology adoption patterns?",
