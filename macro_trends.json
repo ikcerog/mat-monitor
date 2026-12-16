@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-16T03:14:41.427810",
+    "generated_at": "2026-12-16T18:27:23.872647",
     "synthesis_period": "Recent period",
     "data_points": {
       "total_stories": 93,
@@ -10,24 +10,21 @@
   },
   "narrative_threads": [
     {
-      "thread_id": "thread_01",
-      "narrative": "Industry movement: state farm & ikea - tv",
+      "thread_id": "thread_02",
+      "narrative": "Industry movement: experian & ai - data",
       "theme": "Industry Dynamics",
       "supporting_signals": [
-        "signal_000",
-        "signal_003",
-        "signal_004",
-        "signal_002"
+        "signal_001",
+        "signal_006",
+        "signal_004"
       ],
-      "story_count": 51,
+      "story_count": 41,
       "momentum": "mixed",
       "key_players": {
         "brands": [
-          "State Farm",
-          "IKEA",
           "Experian",
-          "U.S. Bank",
-          "Wells Fargo"
+          "IKEA",
+          "article"
         ],
         "technologies": [
           "AI"
@@ -36,62 +33,99 @@
       },
       "time_depth": "developing",
       "outlook": "evolving"
+    },
+    {
+      "thread_id": "thread_01",
+      "narrative": "Technology adoption wave: customer experience & droga5 - new",
+      "theme": "Technology & Innovation",
+      "supporting_signals": [
+        "signal_005",
+        "signal_000",
+        "signal_002"
+      ],
+      "story_count": 36,
+      "momentum": "mixed",
+      "key_players": {
+        "brands": [
+          "State Farm"
+        ],
+        "technologies": [
+          "AI",
+          "customer experience",
+          "chatbot",
+          "artificial intelligence",
+          "mobile app"
+        ],
+        "themes": [
+          "collaboration",
+          "mental health",
+          "equity"
+        ]
+      },
+      "time_depth": "developing",
+      "outlook": "evolving"
     }
   ],
   "thematic_clusters": {
     "mortgage_innovation": {
       "description": "Technology and innovation in mortgage lending",
-      "signals": [
-        {
-          "id": "signal_004",
-          "name": "U.S. Bank & AI - Credit",
-          "story_count": 10,
-          "momentum": "stable"
-        }
-      ],
-      "story_count": 10,
+      "signals": [],
+      "story_count": 0,
       "key_themes": []
     },
     "housing_market_dynamics": {
       "description": "Consumer housing market trends and shifts",
       "signals": [
         {
-          "id": "signal_001",
-          "name": "AI & mobile app - Marketing",
-          "story_count": 23,
+          "id": "signal_003",
+          "name": "AI & U.S. Bank - Marketing",
+          "story_count": 16,
           "momentum": "stable"
         }
       ],
-      "story_count": 23,
+      "story_count": 16,
       "key_themes": [
         "diversity"
       ]
     },
     "customer_experience": {
       "description": "Consumer-facing improvements and storytelling",
-      "signals": [],
-      "story_count": 0,
-      "key_themes": []
+      "signals": [
+        {
+          "id": "signal_005",
+          "name": "customer experience & Droga5 - New",
+          "story_count": 24,
+          "momentum": "stable"
+        }
+      ],
+      "story_count": 24,
+      "key_themes": [
+        "collaboration",
+        "equity",
+        "mental health"
+      ]
     },
     "workplace_culture": {
       "description": "Enterprise culture and employee experience",
       "signals": [
         {
-          "id": "signal_001",
-          "name": "AI & mobile app - Marketing",
-          "story_count": 23,
+          "id": "signal_005",
+          "name": "customer experience & Droga5 - New",
+          "story_count": 24,
           "momentum": "stable"
         },
         {
-          "id": "signal_005",
-          "name": "Anomaly & chatbot - Campaign",
-          "story_count": 11,
+          "id": "signal_003",
+          "name": "AI & U.S. Bank - Marketing",
+          "story_count": 16,
           "momentum": "stable"
         }
       ],
-      "story_count": 34,
+      "story_count": 40,
       "key_themes": [
+        "collaboration",
         "diversity",
+        "equity",
         "mental health"
       ]
     },
@@ -99,39 +133,54 @@
       "description": "Broader industry changes and disruption",
       "signals": [
         {
-          "id": "signal_001",
-          "name": "AI & mobile app - Marketing",
-          "story_count": 23,
+          "id": "signal_005",
+          "name": "customer experience & Droga5 - New",
+          "story_count": 24,
           "momentum": "stable"
         },
         {
-          "id": "signal_000",
-          "name": "State Farm & IKEA - Tv",
+          "id": "signal_001",
+          "name": "Experian & AI - Data",
           "story_count": 20,
           "momentum": "stable"
         },
         {
           "id": "signal_003",
-          "name": "Experian - Years",
-          "story_count": 14,
+          "name": "AI & U.S. Bank - Marketing",
+          "story_count": 16,
           "momentum": "stable"
         },
         {
           "id": "signal_006",
-          "name": "artificial intelligence & AI - Data",
-          "story_count": 8,
+          "name": "IKEA & article - Year",
+          "story_count": 16,
+          "momentum": "stable"
+        },
+        {
+          "id": "signal_000",
+          "name": "artificial intelligence & State Farm - Americans",
+          "story_count": 7,
+          "momentum": "stable"
+        },
+        {
+          "id": "signal_004",
+          "name": "Criteo Applovin Companies",
+          "story_count": 5,
           "momentum": "stable"
         },
         {
           "id": "signal_002",
-          "name": "Global Media Global Media",
-          "story_count": 7,
+          "name": "AI & mobile app - App",
+          "story_count": 5,
           "momentum": "stable"
         }
       ],
-      "story_count": 72,
+      "story_count": 93,
       "key_themes": [
-        "diversity"
+        "collaboration",
+        "diversity",
+        "equity",
+        "mental health"
       ]
     }
   },
@@ -148,6 +197,10 @@
   "entity_landscape": {
     "dominant_brands": [
       {
+        "name": "U.S. Bank",
+        "mentions": 2
+      },
+      {
         "name": "State Farm",
         "mentions": 1
       },
@@ -160,26 +213,26 @@
         "mentions": 1
       },
       {
+        "name": "article",
+        "mentions": 1
+      },
+      {
         "name": "Wayfair",
-        "mentions": 1
-      },
-      {
-        "name": "U.S. Bank",
-        "mentions": 1
-      },
-      {
-        "name": "Wells Fargo",
         "mentions": 1
       }
     ],
     "key_technologies": [
       {
         "name": "AI",
-        "mentions": 26
+        "mentions": 19
       },
       {
         "name": "artificial intelligence",
-        "mentions": 3
+        "mentions": 2
+      },
+      {
+        "name": "customer experience",
+        "mentions": 1
       },
       {
         "name": "chatbot",
@@ -190,23 +243,11 @@
         "mentions": 1
       },
       {
-        "name": "customer experience",
-        "mentions": 1
-      },
-      {
-        "name": "personalization",
-        "mentions": 1
-      },
-      {
         "name": "LOS",
         "mentions": 1
       }
     ],
     "influential_voices": [
-      {
-        "name": "Experiments Your",
-        "mentions": 1
-      },
       {
         "name": "Relevant Digital",
         "mentions": 1
@@ -214,11 +255,19 @@
     ],
     "cultural_movements": [
       {
+        "theme": "collaboration",
+        "frequency": 1
+      },
+      {
         "theme": "mental health",
         "frequency": 1
       },
       {
         "theme": "diversity",
+        "frequency": 1
+      },
+      {
+        "theme": "equity",
         "frequency": 1
       }
     ],
@@ -226,13 +275,11 @@
   },
   "focus_area_insights": {
     "mortgage_lending": {
-      "signal_count": 1,
-      "story_count": 10,
-      "top_signals": [
-        "U.S. Bank & AI - Credit"
-      ],
-      "momentum": "mixed",
-      "key_insight": "Primary focus on u.s. bank & ai - credit with mixed momentum"
+      "signal_count": 0,
+      "story_count": 0,
+      "top_signals": [],
+      "momentum": "stable",
+      "key_insight": "Limited coverage in this period"
     },
     "housing_market": {
       "signal_count": 0,
@@ -243,13 +290,13 @@
     },
     "enterprise_culture": {
       "signal_count": 2,
-      "story_count": 34,
+      "story_count": 40,
       "top_signals": [
-        "AI & mobile app - Marketing",
-        "Anomaly & chatbot - Campaign"
+        "customer experience & Droga5 - New",
+        "AI & U.S. Bank - Marketing"
       ],
       "momentum": "mixed",
-      "key_insight": "Cultural emphasis on ai & mobile app - marketing"
+      "key_insight": "Cultural emphasis on customer experience & droga5 - new"
     },
     "brand_storytelling": {
       "signal_count": 0,
@@ -259,19 +306,33 @@
       "key_insight": "Limited coverage in this period"
     }
   },
-  "emerging_patterns": [],
+  "emerging_patterns": [
+    {
+      "pattern_type": "technology_wave",
+      "description": "Technology adoption theme across multiple signals",
+      "technologies": [
+        "AI",
+        "customer experience",
+        "chatbot",
+        "LOS",
+        "artificial intelligence"
+      ],
+      "signal_count": 4,
+      "significance": "high"
+    }
+  ],
   "strategic_narrative": {
-    "headline": "Focus on AI & mobile app - Marketing",
-    "executive_summary": "Analysis of 93 stories across 7 thematic areas. mixed momentum across the landscape. Primary attention on ai & mobile app - marketing.",
+    "headline": "Focus on customer experience & Droga5 - New",
+    "executive_summary": "Analysis of 93 stories across 7 thematic areas. mixed momentum across the landscape. Primary attention on customer experience & droga5 - new.",
     "key_shifts": [],
     "dominant_themes": [
-      "diversity",
+      "collaboration",
       "mental health"
     ],
     "attention_areas": [
-      "AI & mobile app - Marketing",
-      "State Farm & IKEA - Tv",
-      "Experian - Years"
+      "customer experience & Droga5 - New",
+      "Experian & AI - Data",
+      "AI & U.S. Bank - Marketing"
     ],
     "strategic_questions": [
       "What's driving technology adoption patterns?",
