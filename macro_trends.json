@@ -1,35 +1,32 @@
 {
   "meta": {
-    "generated_at": "2026-12-24T15:08:57.425134",
+    "generated_at": "2026-12-25T15:16:19.003172",
     "synthesis_period": "Recent period",
     "data_points": {
-      "total_stories": 93,
-      "total_signals": 7,
+      "total_stories": 83,
+      "total_signals": 6,
       "time_span_days": 0
     }
   },
   "narrative_threads": [
     {
       "thread_id": "thread_01",
-      "narrative": "Technology adoption wave: ai & article - ai ai",
+      "narrative": "Technology adoption wave: insights & artificial intelligence - like",
       "theme": "Technology & Innovation",
       "supporting_signals": [
-        "signal_005",
-        "signal_000"
+        "signal_000",
+        "signal_003"
       ],
-      "story_count": 36,
+      "story_count": 41,
       "momentum": "mixed",
       "key_players": {
-        "brands": [
-          "article",
-          "knock",
-          "Experian"
-        ],
+        "brands": [],
         "technologies": [
           "AI",
-          "LOS",
-          "Artificial intelligence",
-          "customer experience"
+          "insights",
+          "artificial intelligence",
+          "customer experience",
+          "LOS"
         ],
         "themes": []
       },
@@ -38,23 +35,17 @@
     },
     {
       "thread_id": "thread_02",
-      "narrative": "Industry movement: artificial intelligence & truist - bank",
+      "narrative": "Industry movement: anomaly - billion",
       "theme": "Industry Dynamics",
       "supporting_signals": [
-        "signal_001",
         "signal_002",
-        "signal_006"
+        "signal_005"
       ],
-      "story_count": 33,
+      "story_count": 15,
       "momentum": "mixed",
       "key_players": {
-        "brands": [
-          "Truist"
-        ],
-        "technologies": [
-          "artificial intelligence",
-          "AI"
-        ],
+        "brands": [],
+        "technologies": [],
         "themes": []
       },
       "time_depth": "developing",
@@ -64,29 +55,40 @@
   "thematic_clusters": {
     "mortgage_innovation": {
       "description": "Technology and innovation in mortgage lending",
-      "signals": [],
-      "story_count": 0,
-      "key_themes": []
+      "signals": [
+        {
+          "id": "signal_001",
+          "name": "Chase & insights - New",
+          "story_count": 14,
+          "momentum": "stable"
+        }
+      ],
+      "story_count": 14,
+      "key_themes": [
+        "mental health"
+      ]
     },
     "housing_market_dynamics": {
       "description": "Consumer housing market trends and shifts",
       "signals": [
         {
-          "id": "signal_006",
-          "name": "News Prices Dec",
-          "story_count": 6,
+          "id": "signal_004",
+          "name": "AI & Omnichannel - Marketing",
+          "story_count": 13,
           "momentum": "stable"
         }
       ],
-      "story_count": 6,
-      "key_themes": []
+      "story_count": 13,
+      "key_themes": [
+        "authenticity"
+      ]
     },
     "customer_experience": {
       "description": "Consumer-facing improvements and storytelling",
       "signals": [
         {
           "id": "signal_004",
-          "name": "insights & Omnichannel - Strategy",
+          "name": "AI & Omnichannel - Marketing",
           "story_count": 13,
           "momentum": "stable"
         }
@@ -100,13 +102,13 @@
       "description": "Enterprise culture and employee experience",
       "signals": [
         {
-          "id": "signal_003",
-          "name": "New Ads Using",
-          "story_count": 11,
+          "id": "signal_001",
+          "name": "Chase & insights - New",
+          "story_count": 14,
           "momentum": "stable"
         }
       ],
-      "story_count": 11,
+      "story_count": 14,
       "key_themes": [
         "mental health"
       ]
@@ -115,37 +117,37 @@
       "description": "Broader industry changes and disruption",
       "signals": [
         {
-          "id": "signal_005",
-          "name": "AI & article - Ai Ai",
-          "story_count": 25,
+          "id": "signal_000",
+          "name": "insights & artificial intelligence - Like",
+          "story_count": 22,
           "momentum": "stable"
         },
         {
-          "id": "signal_001",
-          "name": "artificial intelligence & Truist - Bank",
-          "story_count": 14,
+          "id": "signal_003",
+          "name": "AI & LOS - Ai Ai",
+          "story_count": 19,
           "momentum": "stable"
         },
         {
           "id": "signal_004",
-          "name": "insights & Omnichannel - Strategy",
+          "name": "AI & Omnichannel - Marketing",
           "story_count": 13,
           "momentum": "stable"
         },
         {
           "id": "signal_002",
-          "name": "AI - Streaming",
-          "story_count": 13,
+          "name": "Anomaly - Billion",
+          "story_count": 12,
           "momentum": "stable"
         },
         {
-          "id": "signal_000",
-          "name": "AI & Experian - Podcast",
-          "story_count": 11,
+          "id": "signal_005",
+          "name": "News Cable News Dec",
+          "story_count": 3,
           "momentum": "stable"
         }
       ],
-      "story_count": 76,
+      "story_count": 69,
       "key_themes": [
         "authenticity"
       ]
@@ -155,7 +157,7 @@
     "overall_sentiment": "cautious",
     "distribution": {
       "rising": 0,
-      "stable": 7,
+      "stable": 6,
       "declining": 0
     },
     "hot_topics": [],
@@ -164,8 +166,8 @@
   "entity_landscape": {
     "dominant_brands": [
       {
-        "name": "article",
-        "mentions": 2
+        "name": "Chase",
+        "mentions": 1
       },
       {
         "name": "IKEA",
@@ -178,20 +180,16 @@
       {
         "name": "Truist",
         "mentions": 1
-      },
-      {
-        "name": "knock",
-        "mentions": 1
       }
     ],
     "key_technologies": [
       {
         "name": "AI",
-        "mentions": 26
+        "mentions": 24
       },
       {
         "name": "insights",
-        "mentions": 1
+        "mentions": 2
       },
       {
         "name": "Omnichannel",
@@ -212,18 +210,9 @@
       {
         "name": "customer experience",
         "mentions": 1
-      },
-      {
-        "name": "Artificial intelligence",
-        "mentions": 1
       }
     ],
-    "influential_voices": [
-      {
-        "name": "Relevant Digital",
-        "mentions": 1
-      }
-    ],
+    "influential_voices": [],
     "cultural_movements": [
       {
         "theme": "mental health",
@@ -239,38 +228,38 @@
   },
   "focus_area_insights": {
     "mortgage_lending": {
+      "signal_count": 1,
+      "story_count": 14,
+      "top_signals": [
+        "Chase & insights - New"
+      ],
+      "momentum": "mixed",
+      "key_insight": "Primary focus on chase & insights - new with mixed momentum"
+    },
+    "housing_market": {
       "signal_count": 0,
       "story_count": 0,
       "top_signals": [],
       "momentum": "stable",
       "key_insight": "Limited coverage in this period"
     },
-    "housing_market": {
-      "signal_count": 1,
-      "story_count": 6,
-      "top_signals": [
-        "News Prices Dec"
-      ],
-      "momentum": "mixed",
-      "key_insight": "Market narrative centered on news prices dec"
-    },
     "enterprise_culture": {
       "signal_count": 1,
-      "story_count": 11,
+      "story_count": 14,
       "top_signals": [
-        "New Ads Using"
+        "Chase & insights - New"
       ],
       "momentum": "mixed",
-      "key_insight": "Cultural emphasis on new ads using"
+      "key_insight": "Cultural emphasis on chase & insights - new"
     },
     "brand_storytelling": {
       "signal_count": 1,
       "story_count": 13,
       "top_signals": [
-        "insights & Omnichannel - Strategy"
+        "AI & Omnichannel - Marketing"
       ],
       "momentum": "mixed",
-      "key_insight": "Storytelling direction: insights & omnichannel - strategy"
+      "key_insight": "Storytelling direction: ai & omnichannel - marketing"
     }
   },
   "emerging_patterns": [
@@ -279,26 +268,26 @@
       "description": "Technology adoption theme across multiple signals",
       "technologies": [
         "AI",
-        "LOS",
-        "Artificial intelligence",
         "insights",
-        "Omnichannel"
+        "artificial intelligence",
+        "customer experience",
+        "LOS"
       ],
       "signal_count": 3,
       "significance": "high"
     }
   ],
   "strategic_narrative": {
-    "headline": "Focus on AI & article - Ai Ai",
-    "executive_summary": "Analysis of 93 stories across 7 thematic areas. mixed momentum across the landscape. Primary attention on ai & article - ai ai.",
+    "headline": "Focus on insights & artificial intelligence - Like",
+    "executive_summary": "Analysis of 83 stories across 6 thematic areas. mixed momentum across the landscape. Primary attention on insights & artificial intelligence - like.",
     "key_shifts": [],
     "dominant_themes": [
       "mental health"
     ],
     "attention_areas": [
-      "AI & article - Ai Ai",
-      "artificial intelligence & Truist - Bank",
-      "insights & Omnichannel - Strategy"
+      "insights & artificial intelligence - Like",
+      "AI & LOS - Ai Ai",
+      "Chase & insights - New"
     ],
     "strategic_questions": [
       "What's driving technology adoption patterns?",
