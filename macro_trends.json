@@ -1,6 +1,6 @@
 {
   "meta": {
-    "generated_at": "2026-12-29T16:00:32.225147",
+    "generated_at": "2026-12-30T15:36:11.517543",
     "synthesis_period": "Recent period",
     "data_points": {
       "total_stories": 93,
@@ -10,112 +10,125 @@
   },
   "narrative_threads": [
     {
-      "thread_id": "thread_01",
-      "narrative": "Technology adoption wave: chase & ai - streaming",
-      "theme": "Technology & Innovation",
-      "supporting_signals": [
-        "signal_006",
-        "signal_001",
-        "signal_000"
-      ],
-      "story_count": 58,
-      "momentum": "mixed",
-      "key_players": {
-        "brands": [
-          "article",
-          "Chase",
-          "IKEA",
-          "Experian"
-        ],
-        "technologies": [
-          "AI",
-          "customer experience",
-          "LOS",
-          "insights",
-          "artificial intelligence"
-        ],
-        "themes": [
-          "mental health"
-        ]
-      },
-      "time_depth": "sustained",
-      "outlook": "evolving"
-    },
-    {
       "thread_id": "thread_02",
-      "narrative": "Industry movement: ai - ad",
+      "narrative": "Industry movement: artificial intelligence - ad",
       "theme": "Industry Dynamics",
       "supporting_signals": [
-        "signal_005",
-        "signal_004",
         "signal_003",
-        "signal_002"
+        "signal_005",
+        "signal_001",
+        "signal_004"
       ],
-      "story_count": 35,
+      "story_count": 42,
       "momentum": "mixed",
       "key_players": {
         "brands": [
-          "Truist"
+          "Truist",
+          "IKEA",
+          "Experian",
+          "article"
         ],
         "technologies": [
-          "AI"
+          "artificial intelligence"
         ],
         "themes": []
       },
       "time_depth": "developing",
+      "outlook": "evolving"
+    },
+    {
+      "thread_id": "thread_01",
+      "narrative": "Technology adoption wave: ai & artificial intelligence - ai ai",
+      "theme": "Technology & Innovation",
+      "supporting_signals": [
+        "signal_006",
+        "signal_000"
+      ],
+      "story_count": 32,
+      "momentum": "mixed",
+      "key_players": {
+        "brands": [
+          "article"
+        ],
+        "technologies": [
+          "AI",
+          "artificial intelligence",
+          "LOS",
+          "insights",
+          "customer experience"
+        ],
+        "themes": [
+          "DEI",
+          "diversity",
+          "equity"
+        ]
+      },
+      "time_depth": "sustained",
       "outlook": "evolving"
     }
   ],
   "thematic_clusters": {
     "mortgage_innovation": {
       "description": "Technology and innovation in mortgage lending",
-      "signals": [
-        {
-          "id": "signal_006",
-          "name": "Chase & AI - Streaming",
-          "story_count": 24,
-          "momentum": "stable"
-        }
-      ],
-      "story_count": 24,
-      "key_themes": [
-        "mental health"
-      ]
-    },
-    "housing_market_dynamics": {
-      "description": "Consumer housing market trends and shifts",
       "signals": [],
       "story_count": 0,
       "key_themes": []
+    },
+    "housing_market_dynamics": {
+      "description": "Consumer housing market trends and shifts",
+      "signals": [
+        {
+          "id": "signal_002",
+          "name": "AI & Anomaly - Marketing",
+          "story_count": 19,
+          "momentum": "stable"
+        }
+      ],
+      "story_count": 19,
+      "key_themes": [
+        "authenticity",
+        "mental health"
+      ]
     },
     "customer_experience": {
       "description": "Consumer-facing improvements and storytelling",
       "signals": [
         {
-          "id": "signal_000",
-          "name": "insights & artificial intelligence - Data",
-          "story_count": 15,
+          "id": "signal_002",
+          "name": "AI & Anomaly - Marketing",
+          "story_count": 19,
           "momentum": "stable"
         }
       ],
-      "story_count": 15,
+      "story_count": 19,
       "key_themes": [
-        "authenticity"
+        "authenticity",
+        "mental health"
       ]
     },
     "workplace_culture": {
       "description": "Enterprise culture and employee experience",
       "signals": [
         {
-          "id": "signal_006",
-          "name": "Chase & AI - Streaming",
-          "story_count": 24,
+          "id": "signal_002",
+          "name": "AI & Anomaly - Marketing",
+          "story_count": 19,
+          "momentum": "stable"
+        },
+        {
+          "id": "signal_000",
+          "name": "AI & insights - 2027",
+          "story_count": 10,
           "momentum": "stable"
         }
       ],
-      "story_count": 24,
+      "story_count": 29,
       "key_themes": [
-        "mental health"
+        "DEI",
+        "authenticity",
+        "diversity",
+        "equity",
+        "inclusion"
       ]
     },
     "industry_transformation": {
@@ -123,42 +136,42 @@
       "signals": [
         {
           "id": "signal_006",
-          "name": "Chase & AI - Streaming",
-          "story_count": 24,
+          "name": "AI & artificial intelligence - Ai Ai",
+          "story_count": 22,
           "momentum": "stable"
         },
         {
-          "id": "signal_001",
-          "name": "AI & LOS - Ai Ai",
+          "id": "signal_002",
+          "name": "AI & Anomaly - Marketing",
           "story_count": 19,
           "momentum": "stable"
         },
         {
-          "id": "signal_000",
-          "name": "insights & artificial intelligence - Data",
+          "id": "signal_003",
+          "name": "artificial intelligence - Ad",
           "story_count": 15,
           "momentum": "stable"
         },
         {
           "id": "signal_005",
-          "name": "AI - Ad",
+          "name": "Truist - Bank",
           "story_count": 12,
           "momentum": "stable"
         },
         {
-          "id": "signal_004",
-          "name": "Truist - Bank",
+          "id": "signal_001",
+          "name": "mother & IKEA - Real",
+          "story_count": 11,
+          "momentum": "stable"
+        },
+        {
+          "id": "signal_000",
+          "name": "AI & insights - 2027",
           "story_count": 10,
           "momentum": "stable"
         },
         {
-          "id": "signal_003",
-          "name": "Anomaly & AI - Agency",
-          "story_count": 9,
-          "momentum": "stable"
-        },
-        {
-          "id": "signal_002",
+          "id": "signal_004",
           "name": "News Networks News Networks",
           "story_count": 4,
           "momentum": "stable"
@@ -166,8 +179,11 @@
       ],
       "story_count": 93,
       "key_themes": [
+        "DEI",
         "authenticity",
-        "mental health"
+        "diversity",
+        "equity",
+        "inclusion"
       ]
     }
   },
@@ -188,10 +204,6 @@
         "mentions": 2
       },
       {
-        "name": "Chase",
-        "mentions": 1
-      },
-      {
         "name": "IKEA",
         "mentions": 1
       },
@@ -210,11 +222,11 @@
         "mentions": 28
       },
       {
-        "name": "insights",
-        "mentions": 1
+        "name": "artificial intelligence",
+        "mentions": 4
       },
       {
-        "name": "artificial intelligence",
+        "name": "insights",
         "mentions": 1
       },
       {
@@ -236,6 +248,22 @@
       {
         "theme": "mental health",
         "frequency": 1
+      },
+      {
+        "theme": "DEI",
+        "frequency": 1
+      },
+      {
+        "theme": "diversity",
+        "frequency": 1
+      },
+      {
+        "theme": "equity",
+        "frequency": 1
+      },
+      {
+        "theme": "inclusion",
+        "frequency": 1
       }
     ],
     "storytelling_approaches": [
@@ -247,13 +275,11 @@
   },
   "focus_area_insights": {
     "mortgage_lending": {
-      "signal_count": 1,
-      "story_count": 24,
-      "top_signals": [
-        "Chase & AI - Streaming"
-      ],
-      "momentum": "mixed",
-      "key_insight": "Primary focus on chase & ai - streaming with mixed momentum"
+      "signal_count": 0,
+      "story_count": 0,
+      "top_signals": [],
+      "momentum": "stable",
+      "key_insight": "Limited coverage in this period"
     },
     "housing_market": {
       "signal_count": 0,
@@ -263,22 +289,23 @@
       "key_insight": "Limited coverage in this period"
     },
     "enterprise_culture": {
-      "signal_count": 1,
-      "story_count": 24,
+      "signal_count": 2,
+      "story_count": 29,
       "top_signals": [
-        "Chase & AI - Streaming"
+        "AI & Anomaly - Marketing",
+        "AI & insights - 2027"
       ],
       "momentum": "mixed",
-      "key_insight": "Cultural emphasis on chase & ai - streaming"
+      "key_insight": "Cultural emphasis on ai & anomaly - marketing"
     },
     "brand_storytelling": {
       "signal_count": 1,
-      "story_count": 15,
+      "story_count": 19,
       "top_signals": [
-        "insights & artificial intelligence - Data"
+        "AI & Anomaly - Marketing"
       ],
       "momentum": "mixed",
-      "key_insight": "Storytelling direction: insights & artificial intelligence - data"
+      "key_insight": "Storytelling direction: ai & anomaly - marketing"
     }
   },
   "emerging_patterns": [
@@ -287,26 +314,27 @@
       "description": "Technology adoption theme across multiple signals",
       "technologies": [
         "AI",
-        "customer experience",
+        "artificial intelligence",
         "LOS",
         "insights",
-        "artificial intelligence"
+        "customer experience"
       ],
       "signal_count": 3,
       "significance": "high"
     }
   ],
   "strategic_narrative": {
-    "headline": "Focus on Chase & AI - Streaming",
-    "executive_summary": "Analysis of 93 stories across 7 thematic areas. mixed momentum across the landscape. Primary attention on chase & ai - streaming.",
+    "headline": "Focus on AI & artificial intelligence - Ai Ai",
+    "executive_summary": "Analysis of 93 stories across 7 thematic areas. mixed momentum across the landscape. Primary attention on ai & artificial intelligence - ai ai.",
     "key_shifts": [],
     "dominant_themes": [
-      "mental health"
+      "mental health",
+      "DEI"
     ],
     "attention_areas": [
-      "Chase & AI - Streaming",
-      "AI & LOS - Ai Ai",
-      "insights & artificial intelligence - Data"
+      "AI & artificial intelligence - Ai Ai",
+      "AI & Anomaly - Marketing",
+      "artificial intelligence - Ad"
     ],
     "strategic_questions": [
       "What's driving technology adoption patterns?",
